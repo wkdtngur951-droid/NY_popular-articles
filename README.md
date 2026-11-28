@@ -1,13 +1,13 @@
-## 📰 NYTimes Most Popular (Updated: 2026-11-28 10:03:31)
+## 📰 NYTimes Most Popular (Updated: 2026-11-28 18:45:08)
 
-1. [Spending Money in This Economy Means Constantly Doing the Math](https://www.nytimes.com/2026/11/27/business/inflation-consumer-spending-trade-offs-holidays.html)
+1. [The Best Defense Against the Algorithm Might Be Thousands of Years Old](https://www.nytimes.com/2026/11/27/opinion/religion-revival-technology.html)
 
-Within strong consumer spending lie the decisions many families are making to stretch their dollars to cover the meals, trips and activities they value most.
+A life of faith is well suited to the current moment.
 
 
-2. [I Prosecuted Government Corruption. We’re in Trouble.](https://www.nytimes.com/2026/11/27/opinion/corruption-government-prosecutions.html)
+2. [Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond](https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html)
 
-Federal prosecutors will struggle to prosecute any corrupt government official for years.
+A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.
 
 
 3. [Five Big Questions for the 2028 Presidential Race](https://www.nytimes.com/2026/11/27/us/politics/2028-presidential-race-questions.html)
@@ -15,38 +15,38 @@ Federal prosecutors will struggle to prosecute any corrupt government official f
 Will JD Vance and Marco Rubio run? What about Kamala Harris and Alexandria Ocasio-Cortez? And, of course, what role will President Trump play?
 
 
-4. [They Bought Their Dream Home. Their Neighbors Want to Evict Them.](https://www.nytimes.com/2026/11/26/world/europe/pasolini-house-eviction-court.html)
+4. [Why the Georgia Tech Couple Became Another Viral TV Moment](https://www.nytimes.com/2026/11/26/arts/television/georgia-tech-couple-fan-camera-ethics.html)
 
-After an Italian couple bought a house built by Pier Paolo Pasolini, one of the country’s greatest film directors, local villagers claimed the property.
+A young couple’s argument captured by an ESPN college football broadcast was the latest social media frenzy set off by a roving camera during a live event.
 
 
-5. [Johnny Depp’s ‘Ebenezer’ Is Rich-Guy Propaganda](https://www.nytimes.com/2026/11/26/opinion/johnny-depp-ebenezer-david-ellison.html)
+5. [California Hiker Falls 500 Feet to His Death While Trying to Help Son](https://www.nytimes.com/2026/11/27/us/california-baden-powell-hiking-death.html)
+
+Guillermo Batres, 44, slipped while hiking Mount Baden-Powell, northeast of Los Angeles, earlier this week. Two other hikers who were nearby rescued his teenage son and called 911.
+
+
+6. [What the World’s Richest Man Did to the World’s Poorest Children](https://www.nytimes.com/2026/11/28/opinion/elon-musk-usaid-south-sudan.html)
+
+In South Sudan, I discovered more deaths as a result of Elon Musk’s U.S.A.I.D. cuts.
+
+
+7. [Millions of Children Are Losing Food Stamps](https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html)
+
+Republicans said the cuts, part of their domestic policy bill, would root out fraud and push adults to work. But two million children have lost benefits.
+
+
+8. [The New York Times News Quiz, November 27, 2026](https://www.nytimes.com/quiz/2026/11/27/briefing/weekly-news-quiz.html)
+
+Did you follow the news this week? Take our quiz to see how well you stack up with other Times readers.
+
+
+9. [Johnny Depp’s ‘Ebenezer’ Is Rich-Guy Propaganda](https://www.nytimes.com/2026/11/26/opinion/johnny-depp-ebenezer-david-ellison.html)
 
 “Ebenezer” echoes today’s Silicon Valley-centered anti-charity entitlement and reluctance to provide fair pay.
 
 
-6. [East Coast Dries Out After Disruptive Thanksgiving Storm](https://www.nytimes.com/2026/11/27/us/thanksgiving-weather-east-coast-storm.html)
+10. [East Coast Dries Out After Disruptive Thanksgiving Storm](https://www.nytimes.com/2026/11/27/us/thanksgiving-weather-east-coast-storm.html)
 
 Conditions continued to improve on Friday after heavy rain and strong winds lashed the coast from Virginia to New York. But many remained without power and travel disruptions persisted.
-
-
-7. [An Airport Delay Led to an Unexpected Trip Down the Aisle](https://www.nytimes.com/2026/11/27/style/chelsey-rogers-jake-hinson-wedding.html)
-
-When a nationwide ground stop brought air travel to a halt, Chelsey Rogers and Jake Hinson pivoted and married at Hartsfield-Jackson Atlanta International Airport.
-
-
-8. [Supreme Court Rulings Cheered by Republicans Wound Up Hurting Them](https://www.nytimes.com/2026/11/27/us/politics/supreme-court-rulings-midterms-voting.html)
-
-Decisions on voting rights, immigration and corruption generated a backlash that helped spur turnout that drove the Democratic sweep of Congress.
-
-
-9. [Black Friday No Longer Makes the Slightest Bit of Sense](https://www.nytimes.com/2026/11/27/opinion/black-friday-no-longer-makes-the-slightest-bit-of-sense.html)
-
-In an all-sale all-the-time climate, why bother?
-
-
-10. [The E.R. Closed at 5 P.M. A Dying Woman Showed Up 11 Minutes Too Late.](https://www.nytimes.com/2026/11/26/world/canada/port-hardy-woman-dies-outside-er.html)
-
-In rural British Columbia, Courtney McCowan died after paramedics tried to help her in a hospital’s parking lot.
 
 
