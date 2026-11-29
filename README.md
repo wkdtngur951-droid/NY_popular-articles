@@ -1,52 +1,52 @@
-## 📰 NYTimes Most Popular (Updated: 2026-11-29 08:31:20)
+## 📰 NYTimes Most Popular (Updated: 2026-11-29 17:35:26)
 
-1. [Can You Guess the Word of 2026?](https://www.nytimes.com/2026/11/17/style/human-cambridge-word-year-2026.html)
+1. [What the World’s Richest Man Did to the World’s Poorest Children](https://www.nytimes.com/2026/11/28/opinion/elon-musk-usaid-south-sudan.html)
 
-Every November, editors of the Cambridge Dictionary anoint a word of the year that captures the moment. The latest selection says a lot.
-
-
-2. [Goodbye, Electoral College](https://www.nytimes.com/2026/11/23/opinion/national-popular-vote.html)
-
-A U.S. presidential election in which the winner is decided by who gets the most votes is almost a reality.
+In South Sudan, I discovered more deaths as a result of Elon Musk’s U.S.A.I.D. cuts.
 
 
-3. [Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond](https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html)
+2. [Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond](https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html)
 
 A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.
 
 
-4. [The Ultimate Guide for Gifts You Can’t Buy](https://www.nytimes.com/interactive/2026/11/28/business/gift-guide-impossible-items-us-tariffs-security.html)
+3. [NBC Pulls an Ad That Some Described as Antisemitic](https://www.nytimes.com/2026/11/27/business/media/nbc-ad-snl.html)
 
-Blame it on tariffs, national security or geographic scarcity — in the land of plenty, not everything is for sale.
+The commercial appeared during a “Saturday Night Live” holiday special on Wednesday.
 
 
-5. [Netanyahu, Under Pressure, Offers Rival Lead in Unity Government](https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html)
+4. [Mover’s Remorse: Conservatives Rethink Leaving California for Texas](https://www.nytimes.com/2026/11/29/us/california-conservatives-texas-democrats.html)
+
+The Texas election results are reshaping relations between the nation’s two most populous states and forcing some conservatives to rethink their adopted home.
+
+
+5. [It’s the World’s Third Leading Cause of Death. Are Better Treatments Coming?](https://www.nytimes.com/2026/11/28/well/copd-treatments.html)
+
+Chronic obstructive pulmonary disease has long been poorly understood and hard to treat, but that’s changing.
+
+
+6. [Netanyahu, Under Pressure, Offers Rival Lead in Unity Government](https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html)
 
 Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together.
 
 
-6. [A Big Bookstore Arrives Near a Shop on the Corner. This Isn’t a Movie.](https://www.nytimes.com/2026/11/28/nyregion/small-bookstore-barnes-and-noble.html)
+7. [For One Stormy Moment, D.C. Reveled in a Blank Wall Where Trump’s Name Once Hung](https://www.nytimes.com/2026/11/27/us/politics/kennedy-center-trump-name-tarp.html)
 
-In a scenario straight out of “You’ve Got Mail,” a Barnes & Noble opened across from an indie bookstore. Some readers are rejoicing.
-
-
-7. [Flashback: Your Weekly History Quiz, Nov. 28, 2026](https://www.nytimes.com/interactive/2026/11/27/upshot/flashback.html)
-
-Can you sort 8 historical events?
+High winds dislodged a section of tarp obscuring the removal of the president’s name from the John F. Kennedy Center for the Performing Arts, whipping up some members of the capital.
 
 
-8. [Mike Love, Polarizing and Litigious Beach Boys Singer, Dies at 85](https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html)
+8. [I Interrogated Saddam Hussein. This Is What We Got Wrong.](https://www.nytimes.com/2026/11/28/opinion/saddam-hussein-us-iraq-war.html)
 
-He was a crucial part of the group’s tight harmonies and contributed lyrics to classic songs, but earned the ire of fans by repeatedly suing his bandmates.
-
-
-9. [They Bought Their Dream Home. Their Neighbors Want to Evict Them.](https://www.nytimes.com/2026/11/26/world/europe/pasolini-house-eviction-court.html)
-
-After an Italian couple bought a house built by Pier Paolo Pasolini, one of the country’s greatest film directors, local villagers claimed the property.
+As the Iraqi dictator’s chief F.B.I. interrogator, I learned how much pre-Iraq war profilers got wrong about him.
 
 
-10. [Supreme Court Rulings Cheered by Republicans Wound Up Hurting Them](https://www.nytimes.com/2026/11/27/us/politics/supreme-court-rulings-midterms-voting.html)
+9. [Millions of Children Are Losing Food Stamps](https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html)
 
-Decisions on voting rights, immigration and corruption generated a backlash that helped spur turnout that drove the Democratic sweep of Congress.
+Republicans said the cuts, part of their domestic policy bill, would root out fraud and push adults to work. But two million children have lost benefits.
+
+
+10. [G.O.P. Faces ‘Civil War’ Over MAGA Movement’s Future After Midterm Wipeout](https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html)
+
+A fight is escalating over the direction of the political movement that President Trump started.
 
 
