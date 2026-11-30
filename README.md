@@ -1,52 +1,52 @@
-## 📰 NYTimes Most Popular (Updated: 2026-11-29 23:53:47)
+## 📰 NYTimes Most Popular (Updated: 2026-11-30 07:39:24)
 
-1. [Mover’s Remorse: Conservatives Rethink Leaving California for Texas](https://www.nytimes.com/2026/11/29/us/california-conservatives-texas-democrats.html)
+1. [A.I. Is His Wingman](https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html)
+
+To find a life partner, a Manhattan man used chatbots and A.I. agents to improve his dating profile, plan dates and analyze conversations he secretly recorded. What’s not to love?
+
+
+2. [My Father, John le Carré, Knew Whom to Trust](https://www.nytimes.com/2026/11/29/opinion/john-le-carre-spies-morals.html)
+
+In a world where everything, and everyone, seems untrustworthy, here’s why spies have become beacons of moral clarity.
+
+
+3. [It’s the World’s Third Leading Cause of Death. Are Better Treatments Coming?](https://www.nytimes.com/2026/11/28/well/copd-treatments.html)
+
+Chronic obstructive pulmonary disease has long been poorly understood and hard to treat, but that’s changing.
+
+
+4. [‘Pride and Prejudice’ Is the Gift That Keeps on Giving](https://www.nytimes.com/2026/11/29/opinion/pride-and-prejudice-netflix-adaptation.html)
+
+Jane Austen miraculously transcends the centuries with her flawed and fabulous characters.
+
+
+5. [Mover’s Remorse: Conservatives Rethink Leaving California for Texas](https://www.nytimes.com/2026/11/29/us/california-conservatives-texas-democrats.html)
 
 The Texas election results are reshaping relations between the nation’s two most populous states and forcing some conservatives to rethink their adopted home.
 
 
-2. [For One Stormy Moment, D.C. Reveled in a Blank Wall Where Trump’s Name Once Hung](https://www.nytimes.com/2026/11/27/us/politics/kennedy-center-trump-name-tarp.html)
+6. [California Hiker Falls 500 Feet to His Death While Trying to Help Son](https://www.nytimes.com/2026/11/27/us/california-baden-powell-hiking-death.html)
 
-High winds dislodged a section of tarp obscuring the removal of the president’s name from the John F. Kennedy Center for the Performing Arts, whipping up some members of the capital.
-
-
-3. [My Experiences at Auschwitz Were Inhuman. My Captors Were All Too Human.](https://www.nytimes.com/2026/11/28/opinion/holocaust-auschwitz-broadway-play-blueberries.html)
-
-A new play shows the leisure time of my captors at Auschwitz.
+Guillermo Batres, 44, slipped while hiking Mount Baden-Powell, northeast of Los Angeles, earlier this week. Two other hikers who were nearby rescued his teenage son and called 911.
 
 
-4. [G.O.P. Faces ‘Civil War’ Over MAGA Movement’s Future After Midterm Wipeout](https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html)
+7. [NBC Pulls an Ad That Some Described as Antisemitic](https://www.nytimes.com/2026/11/27/business/media/nbc-ad-snl.html)
 
-A fight is escalating over the direction of the political movement that President Trump started.
-
-
-5. [A Big Bookstore Arrives Near a Shop on the Corner. This Isn’t a Movie.](https://www.nytimes.com/2026/11/28/nyregion/small-bookstore-barnes-and-noble.html)
-
-In a scenario straight out of “You’ve Got Mail,” a Barnes & Noble opened across from an indie bookstore. Some readers are rejoicing.
+The commercial appeared during a “Saturday Night Live” holiday special on Wednesday.
 
 
-6. [Flashback: Your Weekly History Quiz, Nov. 28, 2026](https://www.nytimes.com/interactive/2026/11/27/upshot/flashback.html)
+8. [Gen Z New Yorkers Can’t Afford to Skip This Line](https://www.nytimes.com/2026/11/29/nyregion/gen-z-job-hunt-waiting-in-line.html)
 
-Can you sort 8 historical events?
-
-
-7. [They Bought Their Dream Home. Their Neighbors Want to Evict Them.](https://www.nytimes.com/2026/11/26/world/europe/pasolini-house-eviction-court.html)
-
-After an Italian couple bought a house built by Pier Paolo Pasolini, one of the country’s greatest film directors, local villagers claimed the property.
+The labor market is brutal. Recruiters hardly ever return emails. A.I. avatars are conducting interviews. Cue the return of the IRL job hunt.
 
 
-8. [What the World’s Richest Man Did to the World’s Poorest Children](https://www.nytimes.com/2026/11/28/opinion/elon-musk-usaid-south-sudan.html)
+9. [A.I. Has Upended Math. Is Physics Next?](https://www.nytimes.com/2026/11/28/science/ai-math-physics-next.html)
 
-In South Sudan, I discovered more deaths as a result of Elon Musk’s U.S.A.I.D. cuts.
-
-
-9. [The Ultimate Guide for Gifts You Can’t Buy](https://www.nytimes.com/interactive/2026/11/28/business/gift-guide-impossible-items-us-tariffs-security.html)
-
-Blame it on tariffs, national security or geographic scarcity — in the land of plenty, not everything is for sale.
+The need to test theories in the world will limit what the technology can do on its own. But physicists say it’s becoming increasingly skilled — and useful.
 
 
-10. [Millions of Children Are Losing Food Stamps](https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html)
+10. [Southern California Faces ‘Life-Threatening’ Flooding as Powerful Storm Looms](https://www.nytimes.com/2026/11/28/weather/rain-storm-southern-california.html)
 
-Republicans said the cuts, part of their domestic policy bill, would root out fraud and push adults to work. But two million children have lost benefits.
+The storm could bring up to 10 inches of rain in some places on Tuesday, forecasters said. Hourly rainfall rates of up to an inch will be common.
 
 
