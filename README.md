@@ -1,52 +1,52 @@
-## 📰 NYTimes Most Popular (Updated: 2026-12-01 10:33:25)
+## 📰 NYTimes Most Popular (Updated: 2026-12-02 08:39:06)
 
-1. [A White House Ally Could Soon Assume Watchdog Role](https://www.nytimes.com/2026/11/30/us/politics/trump-eric-ueland-gao.html)
+1. [The 10 Best Books of 2026](https://www.nytimes.com/2026/12/01/books/review/10-best-books-2026.html)
 
-If confirmed, Eric Ueland would receive a 15-year term leading an oversight agency that has recently uncovered a pattern of White House violations.
-
-
-2. [Spain Swings Right, and Europe Wonders if a Wave Is Building](https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html)
-
-The far right’s strong performance on Sunday could be a prelude to bigger nationalist wins in Europe over the coming year. But the picture is still complex.
+The staff of The New York Times Book Review choose the year’s top fiction and nonfiction.
 
 
-3. [Rockettes Director Abruptly Departs After Debut of ‘Edgy’ Dance](https://www.nytimes.com/2026/11/30/arts/dance/rockettes-branam-radio-city-dolan.html)
+2. [John Wayne’s Name Will Be Removed From a Southern California Airport](https://www.nytimes.com/2026/12/01/us/john-wayne-airport-name.html)
+
+Orange County, Calif., officials voted to remove the name of Mr. Wayne, the famed Western actor, because of racist comments he made in 1971.
+
+
+3. [Democrats Are Quietly Rewriting Their Climate Agenda](https://www.nytimes.com/2026/12/01/climate/democrats-climate-agenda-congress-states.html)
+
+In the U.S. Capitol and in statehouses around the country, the party is looking for ways to advance climate initiatives without calling them that.
+
+
+4. [Melania Trump’s Christmas Decorations: Flowers, Ribbons and a Hologram](https://www.nytimes.com/2026/11/30/us/politics/melania-trump-white-house-christmas.html)
+
+The White House holiday décor was pretty traditional, with the exception of the shimmering hologram Christmas tree.
+
+
+5. [White House Confirms Lutnick Will Testify, Reversing Earlier Refusal](https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html)
+
+The administration said Commerce Secretary Howard Lutnick would appear before the Senate Banking Committee, after lawmakers said earlier that he had refused.
+
+
+6. [Trump and His Team Have Sided With the Enemy](https://www.nytimes.com/2026/12/01/opinion/trump-witkoff-kushner-russia-putin-ukraine.html)
+
+The U.S. has supported unsavory leaders in the past, but the sycophancy directed at Vladimir Putin is unique.
+
+
+7. [Israel’s Eisenkot Poised to Form New Government Without Netanyahu](https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html)
+
+Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote and a transition of power could come within days.
+
+
+8. [Rockettes Director Abruptly Departs After Debut of ‘Edgy’ Dance](https://www.nytimes.com/2026/11/30/arts/dance/rockettes-branam-radio-city-dolan.html)
 
 The producers of the “Christmas Spectacular” at Radio City Music Hall did not explain the circumstances of Julie Branam’s exit so early in the holiday run.
 
 
-4. [Mover’s Remorse: Conservatives Rethink Leaving California for Texas](https://www.nytimes.com/2026/11/29/us/california-conservatives-texas-democrats.html)
+9. [A Church Intern Packed the Pews. Then, the Pastor Discovered His Posts.](https://www.nytimes.com/2026/12/01/us/a-church-intern-packed-the-pews-then-the-pastor-discovered-his-posts.html)
 
-The Texas election results are reshaping relations between the nation’s two most populous states and forcing some conservatives to rethink their adopted home.
-
-
-5. [G.O.P. Faces ‘Civil War’ Over MAGA Movement’s Future After Midterm Wipeout](https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html)
-
-A fight is escalating over the direction of the political movement that President Trump started.
+Fresh out of high school, Richard Ackerman devoted himself to two causes: breathing new life into Protestant congregations, and building a brand as an online provocateur.
 
 
-6. [What the World’s Richest Man Did to the World’s Poorest Children](https://www.nytimes.com/2026/11/28/opinion/elon-musk-usaid-south-sudan.html)
+10. [Jensen Huang Denies Wrongdoing, Drawing Lawmakers’ Ire](https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html)
 
-In South Sudan, I discovered more deaths as a result of Elon Musk’s U.S.A.I.D. cuts.
-
-
-7. [NBC Pulls an Ad That Some Described as Antisemitic](https://www.nytimes.com/2026/11/27/business/media/nbc-ad-snl.html)
-
-The commercial appeared during a “Saturday Night Live” holiday special on Wednesday.
-
-
-8. [A Twist on ‘The Truman Show’ Shocks Denmark Into Debate Over TV Bullying](https://www.nytimes.com/2026/11/30/world/europe/denmark-everyone-loves-rasmus-tv-truman-show.html)
-
-A comedian thought his moviemaking dreams had come true. He had been tricked, for months, by a cast of nearly 150 people.
-
-
-9. [Unusually Strong Storm Prompts Evacuation Warnings in Southern California](https://www.nytimes.com/2026/11/30/weather/la-rain-storm-forecast.html)
-
-Weather forecasters have issued one of their most intense rain warnings for Tuesday.
-
-
-10. [This Chart Shows How Insanely Expensive Health Care Has Become](https://www.nytimes.com/2026/11/30/opinion/health-care-affordability-crisis.html)
-
-The amount America spends on health care is already huge, and it’s growing fast.
+Members of Congress emerged from a lengthy interview with the Nvidia chief saying he failed to answer key questions and was willfully blind about his conduct.
 
 
