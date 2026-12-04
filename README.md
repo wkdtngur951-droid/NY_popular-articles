@@ -1,52 +1,52 @@
-## 📰 NYTimes Most Popular (Updated: 2026-12-03 11:09:49)
+## 📰 NYTimes Most Popular (Updated: 2026-12-04 07:41:08)
 
-1. [Best Movies of 2026](https://www.nytimes.com/2026/12/02/movies/best-movies-2026.html)
+1. [Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee](https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html)
+
+The rare upheaval threatens to embroil the normally staid committee in politics and tarnish its reputation.
+
+
+2. [‘Just Stop Talking’: Judge Grills Prosecutor Who Charged ICE Protesters](https://www.nytimes.com/2026/12/02/us/broadview-six-ice-protestors-andrew-boutros.html)
+
+U.S. Attorney Andrew S. Boutros appeared before a skeptical federal judge as part of an inquiry into potential prosecutorial misconduct.
+
+
+3. [Best Movies of 2026](https://www.nytimes.com/2026/12/02/movies/best-movies-2026.html)
 
 Our film critics rank their 10 favorites of the year.
 
 
-2. [Iran Is Hitting Ships and U.S. Drones as Hormuz Fighting Escalates](https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html)
+4. [I’m Warren Buffett’s Son. How Much Does One Person Need?](https://www.nytimes.com/2026/12/03/opinion/warren-buffett-son-wealth.html)
 
-American officials have described the situation in the Strait of Hormuz as under control and have said little about the drone losses.
-
-
-3. [The 10 Best Books of 2026](https://www.nytimes.com/2026/12/01/books/review/10-best-books-2026.html)
-
-The staff of The New York Times Book Review choose the year’s top fiction and nonfiction.
+My dad played by the rules. He knew they were rigged.
 
 
-4. [She Was Expected to Die as a Toddler. She’s 13 Now.](https://www.nytimes.com/2026/12/02/well/spinraza-sma-spinal-muscular-atrophy.html)
+5. [In AR-15 Case, Justice Amy Coney Barrett Emerges as Pivotal Figure](https://www.nytimes.com/2026/12/03/us/politics/the-docket-barrett-guns.html)
 
-Emma Larson was diagnosed with spinal muscular atrophy as a baby. A new drug came in time to save her life, but not early enough for her to be unaffected by the disease.
-
-
-5. [Jimmy Kimmel Is Floored Over a Rug with Trump’s Face on It](https://www.nytimes.com/2026/12/02/arts/television/jimmy-kimmel-trump-gift-rug.html)
-
-Kimmel said the personalized gift from the president of Azerbaijan showed he “has obviously been paying attention to how to get Trump to play nice.”
+At Supreme Court arguments over banning the weapons, she appeared to sketch out a plan to address gun violence.
 
 
-6. [Impeachment May Be Inescapable](https://www.nytimes.com/2026/12/02/opinion/trump-impeach-nvidia.html)
+6. [U.S. Agencies and Tech Giants Urge Cybersecurity Upgrades as A.I. Concerns Grow](https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html)
 
-Nvidia is only the latest of President Trump’s arguably impeachable offenses.
-
-
-7. [Jensen Huang Denies Wrongdoing, Drawing Lawmakers’ Ire](https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html)
-
-Members of Congress emerged from a lengthy interview with the Nvidia chief saying he failed to answer key questions and was willfully blind about his conduct.
+Even as some leading experts sought to temper the rising concern, the warnings prompted a slide in Bitcoin and other cryptocurrencies.
 
 
-8. [Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96](https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html)
+7. [Republicans Unleash on Huang, Deepening a Rift With Trump](https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html)
 
-One of the richest men in the world, Mr. Buffett was admired by Main Street and Wall Street alike for his financial acumen and practical investment philosophies.
-
-
-9. [Congress Clears Another Epstein Files Bill With Unanimous Senate Vote](https://www.nytimes.com/2026/12/02/us/politics/senate-epstein-files-bill.html)
-
-Legislation to enforce a transparency law enacted last year after resistance from the Trump administration sailed through both chambers this week after Republicans defied their leaders to force it to the floor.
+The harsh questioning of Jensen Huang, the Nvidia chief, and demand for answers from Howard Lutnick, the commerce secretary, were a sharp break with the president.
 
 
-10. [A Church Intern Packed the Pews. Then, the Pastor Discovered His Posts.](https://www.nytimes.com/2026/12/01/us/a-church-intern-packed-the-pews-then-the-pastor-discovered-his-posts.html)
+8. [The Question That Broke Jensen Huang’s Facade](https://www.nytimes.com/2026/12/03/opinion/jensen-huang-nvidia-testimony-hearing.html)
 
-Fresh out of high school, Richard Ackerman devoted himself to two causes: breathing new life into Protestant congregations, and building a brand as an online provocateur.
+The Nvidia C.E.O. seemed particularly unnerved in one telling moment.
+
+
+9. [To Know Why Jensen Huang Shouldn’t Run Nvidia, Just Listen to Him](https://www.nytimes.com/2026/12/03/opinion/jensen-huang-hearing-nvidia-big-tech.html)
+
+The industry has learned exactly the wrong lesson. 
+
+
+10. [Best TV of 2026](https://www.nytimes.com/2026/12/03/arts/television/best-tv-shows-2026.html)
+
+Our television critics on the best shows of the year.
 
 
