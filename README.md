@@ -1,52 +1,52 @@
-## 📰 NYTimes Most Popular (Updated: 2026-12-07 21:38:26)
+## 📰 NYTimes Most Popular (Updated: 2026-12-08 07:29:51)
 
-1. [The Revolution Against Death](https://www.nytimes.com/2026/12/06/opinion/aging-death-living-forever-longevity.html)
+1. [So Your Flight Got Canceled. Be Grateful.](https://www.nytimes.com/2026/12/07/opinion/gratitude-crisis-motivation.html)
 
-The dream of living forever draws eager attendees to a conference in San Diego.
-
-
-2. [The C.I.A. Didn’t Kill J.F.K. What It Actually Did Is Bad Enough.](https://www.nytimes.com/2026/12/05/opinion/mcdonagh-cia-coup-trump-cuba.html)
-
-A White House that will sabotage a government abroad may well subvert democracy at home.
+Small economic crises often enable policymakers and investors to avoid bigger disasters.
 
 
-3. [Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens.](https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html)
+2. [Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions](https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html)
 
-The chemical industry has pushed the administration to exempt scores of polluters from new regulations.
-
-
-4. [Marlyne Barrett, Who Starred in ‘Chicago Med,’ Dies at 48](https://www.nytimes.com/2026/12/05/arts/television/marylyne-barrett-dead.html)
-
-Ms. Barrett also appeared in “Law & Order,” “Chicago P.D.” and “Chicago Fire.”
+Tim Teter, Nvidia’s general counsel, told lawmakers he was no longer sure of Mr. Huang’s motivations after the C.E.O. admitted to an affair with a woman linked to Chinese intelligence.
 
 
-5. [Nantucket’s Christmas Stroll Has Turned Into a Day-Drinking Banger](https://www.nytimes.com/2026/12/06/us/nantucket-christmas-stroll-weekend.html)
+3. [I’m Warren Buffett’s Son. How Much Does One Person Need?](https://www.nytimes.com/2026/12/03/opinion/warren-buffett-son-wealth.html)
 
-Influencers, wealthy tourists and abundant alcohol are changing the character of the island and one of its most storied traditions, some locals say.
-
-
-6. [The Last Thing the Supreme Court Needs Is a Cold War](https://www.nytimes.com/2026/12/06/opinion/supreme-court-packing-blumenthal-gorsuch.html)
-
-It would cause more problems than it solves.
+My dad played by the rules. He knew they were rigged.
 
 
-7. [Three Great Documentaries to Stream](https://www.nytimes.com/2026/11/27/movies/great-documentaries-streaming.html)
+4. [The Question That Broke Jensen Huang’s Facade](https://www.nytimes.com/2026/12/03/opinion/jensen-huang-nvidia-testimony-hearing.html)
 
-This month’s picks include a 50-year-old labor classic, a restored Soviet rock portrait and a look at comedy’s “Godspell” roots.
-
-
-8. [After Four Messy Years, Kohl’s Finally Picks Up the Clutter](https://www.nytimes.com/2026/12/06/business/kohls-holiday-shopping-chief-executive.html)
-
-Michael Bender, the chief executive, has returned the department store to growth by tidying stores and getting back to basics.
+The Nvidia C.E.O. seemed particularly unnerved in one telling moment.
 
 
-9. [The 65 Most Stylish People of 2026](https://www.nytimes.com/2026/12/07/style/most-stylish-people-2026.html)
+5. [Apple Heir Laurene Powell Jobs to Spend Billions to Fight Global Warming](https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html)
+
+She named Lisa P. Jackson, the former leader of the Environmental Protection Agency, to run a foundation with $3.4 billion to disburse over a decade.
+
+
+6. [Tesla and SpaceX Abandon Merger Talks](https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html)
+
+The deal would have consolidated Elon Musk’s business empire, but the companies could not agree on terms, according to filings.
+
+
+7. [Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover](https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html)
+
+The government has funneled money paid by defendants to settle federal lawsuits, including $300 million from TikTok, into the president’s pet projects in the capital.
+
+
+8. [The 65 Most Stylish People of 2026](https://www.nytimes.com/2026/12/07/style/most-stylish-people-2026.html)
 
 These actors, musicians, athletes and, yes, even astronauts told a story about how people got dressed this year.
 
 
-10. [The Americans Who Believe They’ll Find a Better Life in Russia](https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html)
+9. [The Americans Who Believe They’ll Find a Better Life in Russia](https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html)
 
 Hundreds of disaffected Americans from across the political spectrum have moved to President Vladimir V. Putin’s Russia, boosting Kremlin propaganda.
+
+
+10. [Hochul Seeks to Raise Taxes on Big Companies and the Rich for Child Care](https://www.nytimes.com/2026/12/07/nyregion/hochul-corporate-tax-universal-child-care.html)
+
+Gov. Kathy Hochul proposed raising taxes on companies that make over $10 million and some New Yorkers earning over $2 million. The proposal must be approved by lawmakers.
 
 
