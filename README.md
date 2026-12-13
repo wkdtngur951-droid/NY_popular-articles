@@ -1,52 +1,52 @@
-## 📰 NYTimes Most Popular (Updated: 2026-12-13 02:40:19)
+## 📰 NYTimes Most Popular (Updated: 2026-12-13 17:17:56)
 
-1. [Seventeen Years Passed Between Their First Meeting and First Date](https://www.nytimes.com/2026/12/11/style/stephanie-horan-nj-burkett-wedding.html)
+1. [Flashback: Your Weekly History Quiz, Dec. 12, 2026](https://www.nytimes.com/interactive/2026/12/11/upshot/flashback.html)
 
-Stephanie Horan and N.J. Burkett, a correspondent at WABC-TV, had been catching up every year at the same fund-raiser since 2005.
-
-
-2. [Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect](https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html)
-
-Officials felt they had caught an aggressive owl that was behind dozens of attacks in Brookline, Mass. In an unexpected twist, the owl died of suspected rodenticide poisoning, an official said.
+Can you sort 8 historical events?
 
 
-3. [This Cancer Is a Death Sentence for Kids. You Can Help Save Them.](https://www.nytimes.com/2026/12/12/opinion/charity-holiday-gift-braden-james-cancer.html)
+2. [Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course](https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html)
 
-Funding to fight D.I.P.G. has been obliterated. One couple is helping fill the gap.
-
-
-4. [‘Who Will Be Next?’ Race for President Is the Most Wide Open in Generations](https://www.nytimes.com/2026/12/12/us/politics/who-will-be-next-race-for-president-is-the-most-wide-open-in-generations.html)
-
-Washington is entering a two-year transition marked by uncertainty and generational change as both parties begin to redefine themselves for the post-Trump era.
+The decision was part of a larger confrontation over the future of East Potomac Park, where President Trump wants to build a championship-level course.
 
 
-5. [Of All the Trains on the Northeast Corridor, Joe Biden Walked Onto Mine](https://www.nytimes.com/2026/12/10/us/politics/biden-amtrak-train.html)
+3. [He Helped Topple Maduro. A Giant Oil Deal Was His Reward.](https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html)
 
-The former president plopped himself down on the Acela only to find out that his seatmate was a New York Times White House correspondent.
+Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches.
 
 
-6. [Ethel Caterham, World’s Oldest Person, Dies at 117](https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html)
+4. [Ethel Caterham, World’s Oldest Person, Dies at 117](https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html)
 
 Ms. Caterham was the first British person to reach 117 years old. She was the last person to have lived under King Edward VII, the eldest son of Queen Victoria.
 
 
-7. [Federal Authorities Search N.Y. Compound of Dance Group Shen Yun](https://www.nytimes.com/2026/12/10/nyregion/shen-yun-investigation-federal-raid.html)
+5. [Trump Expands Use of Political Appointees Across Federal Government](https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html)
 
-The group, which is run by the Falun Gong religious movement, came under heightened scrutiny following an investigation by The New York Times.
-
-
-8. [What Mindy Kaling Left Out of Her GLP-1 Confession](https://www.nytimes.com/2026/12/11/opinion/mindy-kaling-glp1-ro-weight-women.html)
-
-It’s become commonplace for celebrities to lose weight and hide or deny how they did it. But it should still surprise us that it took them so long to surrender.
+In his second term, President Trump has placed more allies who do not need Senate confirmation in key agencies, helping drive his agenda as the civilian work force has shrunk.
 
 
-9. [What We Know About the Suspect in the Mosque Shooting](https://www.nytimes.com/2026/12/11/us/milwaukee-mosque-shooting-suspect.html)
+6. [‘Who Will Be Next?’ Race for President Is the Most Wide Open in Generations](https://www.nytimes.com/2026/12/12/us/politics/who-will-be-next-race-for-president-is-the-most-wide-open-in-generations.html)
 
-The 19-year-old from Edgerton, a small Wisconsin town, is said to have worn tactical gear adorned with a swastika during the attack, which shocked those who knew him.
+Washington is entering a two-year transition marked by uncertainty and generational change as both parties begin to redefine themselves for the post-Trump era.
 
 
-10. [Democrats Embrace Generational Change — Just Not All at Once](https://www.nytimes.com/2026/12/11/us/politics/democrats-generational-change-committees.html)
+7. [‘Jeffreyland’: How Epstein Built a Web of Elite Men and Women He Exploited](https://www.nytimes.com/interactive/2026/12/12/us/jeffrey-epstein-network.html)
+
+After leaving jail, Jeffrey Epstein created a new system of predation and influence peddling. The Times found that he connected dozens of his friends with his victims.
+
+
+8. [Democrats Embrace Generational Change — Just Not All at Once](https://www.nytimes.com/2026/12/11/us/politics/democrats-generational-change-committees.html)
 
 Democrats in Congress agreed to eventually impose term limits on committee leaders, but they also re-elected some of their longest-serving and oldest members for key posts.
+
+
+9. [This Cancer Is a Death Sentence for Kids. You Can Help Save Them.](https://www.nytimes.com/2026/12/12/opinion/charity-holiday-gift-braden-james-cancer.html)
+
+Funding to fight D.I.P.G. has been obliterated. One couple is helping fill the gap.
+
+
+10. [Midterms End With Republican Victories in Louisiana House Runoffs](https://www.nytimes.com/2026/12/12/us/politics/louisiana-runoff-firment-miguez.html)
+
+Two state lawmakers, Gabe Firment and Blake Miguez, fought off Democratic challengers in districts that were heavily Republican.
 
 
