@@ -1,52 +1,52 @@
-## 📰 NYTimes Most Popular (Updated: 2026-12-14 07:36:07)
+## 📰 NYTimes Most Popular (Updated: 2026-12-15 04:49:33)
 
-1. [‘Jeffreyland’: How Epstein Built a Web of Elite Men and Women He Exploited](https://www.nytimes.com/interactive/2026/12/12/us/jeffrey-epstein-network.html)
+1. [I Enrolled an A.I. Agent in College. It Just Graduated.](https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html)
 
-After leaving jail, Jeffrey Epstein created a new system of predation and influence peddling. The Times found that he connected dozens of his friends with his victims.
-
-
-2. [The Hunt for Professor Molchanov](https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html)
-
-Russia has stolen billions from Ukraine. To recoup a small part of that, and make a big point, the Ukrainians set a trap at the top of the world.
+Education is hurtling toward an existential crisis.
 
 
-3. [I’m Sick of Antihero Worship](https://www.nytimes.com/2026/12/13/opinion/antihero-television-lord-rings-tolkien.html)
+2. [Azealia Banks’s Show Is Canceled After Her Racist Posts About Liang](https://www.nytimes.com/2026/12/13/nyregion/azealia-banks-liang-canceled.html)
 
-Evil is seductive but it is still evil. Good people are flawed but they are still good.
-
-
-4. [Lee Majors, Star of ‘The Six Million Dollar Man,’ Dies at 87](https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html)
-
-He played Col. Steve Austin in the sci-fi action series. He also appeared in other television series, such as “The Big Valley” and “The Fall Guy.”
+The rapper, who has a history of racist comments, had been scheduled to perform in New York on Monday. She posted online about the killing of Liang Jiecai.
 
 
-5. [After a $1 Billion Gamble in the Gulf, the Guggenheim Is Struggling at Home](https://www.nytimes.com/2026/12/13/arts/design/guggenheim-finances-endowment-abu-dhabi.html)
+3. [A Custody Battle Like No Other](https://www.nytimes.com/2026/12/14/us/custody-battle-foster-parents-twins-winquist-lewis.html)
 
-The Guggenheim Abu Dhabi, financed by the Emirati government, is opening to great fanfare. But back in New York, the flagship museum’s fortunes are falling.
-
-
-6. [The Big Questions About Jeffrey Epstein: What The Times Has Learned](https://www.nytimes.com/article/jeffrey-epstein-sex-abuse-times-investigations.html)
-
-Here is what we know about the sexual predator whose secrets spurred an international reckoning over money, power and complicity. Check back for updates.
+A court decides the fate of 3-year-old twins at the center of a fight between foster parents and a 69-year-old mother of 13.
 
 
-7. [James Taylor Was a Joyful Caretaker of His Berkshires Home](https://www.nytimes.com/2026/12/09/arts/music/james-taylor-berkshires-house-fire.html)
+4. [Americans Can’t Afford Their Dental Care](https://www.nytimes.com/interactive/2026/12/13/well/dental-health-care-costs.html)
 
-The singer’s home was destroyed by a fire on Monday. He had documented his bucolic life there in photos, videos and on social media over the years.
-
-
-8. [I’m Done With Efficiency](https://www.nytimes.com/2026/12/13/opinion/efficiency-saving-time-christmas.html)
-
-The efficiency economy is booming. But what we save in time, we lose in the togetherness we create in the messy inefficiency of human effort.
+Even those with insurance are turning to free clinics for fillings, extractions and other treatments that would otherwise be out of reach
 
 
-9. [Johnson, Set to Leave Leadership, Suggests He Could Also Depart Congress](https://www.nytimes.com/2026/12/13/us/politics/mike-johnson-congress.html)
+5. [Why Do We Dream?](https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html)
+
+You might wonder what your nocturnal reveries mean. Scientists also want to know why we evolved to have them.
+
+
+6. [Johnson, Set to Leave Leadership, Suggests He Could Also Depart Congress](https://www.nytimes.com/2026/12/13/us/politics/mike-johnson-congress.html)
 
 Mike Johnson, the Louisiana Republican who has been House speaker since 2023, remained noncommittal on Sunday about serving out his sixth term.
 
 
-10. [You’ve Called Us a Broken and Wasted Generation. Here’s My Response.](https://www.nytimes.com/2026/12/11/opinion/gen-z-mental-health-speechwriter-pandemic.html)
+7. [Hollywood’s Gay Awakening](https://www.nytimes.com/2026/12/14/opinion/gay-hollywood-actors.html)
 
-The panic over Gen Z says as much about older generations as it does about us.
+Gay artists and gay characters abound this Oscar season.
+
+
+8. [Judge Deals Blow to Justice Dept. Effort to Indict Comey Over Classified Leaks](https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html)
+
+By throwing out an unorthodox charging document, the judge crippled the department’s effort to pursue James B. Comey, one of President Trump’s most reviled political opponents.
+
+
+9. [Entire Police Force in Oklahoma Town Resigns After 70-Year-Old Woman Is Tasered](https://www.nytimes.com/2026/12/14/us/police-resign-howe-oklahoma-woman-tased.html)
+
+The handful of police officers in Howe, Okla., a town of fewer than 700 people, resigned last week after body camera footage of a traffic stop went viral and set off outrage.
+
+
+10. [Rigged Bar Exam Scores Mean These Lawyers May Lose Their Licenses](https://www.nytimes.com/2026/12/14/us/bar-exam-tampering-lawyers-arkansas.html)
+
+Samantha Stephenson was told her law license will no longer be valid after a court employee was accused of tampering with tests. Now she’s trying to salvage her career.
 
 
