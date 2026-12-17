@@ -1,8 +1,8 @@
-## 📰 NYTimes Most Popular (Updated: 2026-12-16 21:36:41)
+## 📰 NYTimes Most Popular (Updated: 2026-12-17 02:08:06)
 
-1. [At Least 3 Are Injured in Plane Collision on J.F.K. Taxiway](https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html)
+1. [The Tragedy of Mitch McConnell](https://www.nytimes.com/2026/12/16/opinion/mitch-mcconnell-senate.html)
 
-The tails of two planes struck each other on a terminal ramp at John F. Kennedy International Airport on Tuesday, officials said. The injuries were not life-threatening.
+Mr. McConnell had elevated a very particular form of politics, seeking power less to shape policy than to set himself and his party up for the next elections.
 
 
 2. [How to Protect Your Private Information From Hackers](https://www.nytimes.com/2026/12/16/technology/personaltech/passwords-digital-security-tips.html)
@@ -10,43 +10,43 @@ The tails of two planes struck each other on a terminal ramp at John F. Kennedy 
 You can’t prevent data breaches, but you can try to limit your exposure.
 
 
-3. [The Tragedy of Mitch McConnell](https://www.nytimes.com/2026/12/16/opinion/mitch-mcconnell-senate.html)
+3. [‘I’m Going to Kill You’: Dashcam Video Captures Slain Driver’s Rage](https://www.nytimes.com/2026/12/15/us/sf-road-rage-shooting-dashcam-olivia-quinn.html)
 
-Mr. McConnell had elevated a very particular form of politics, seeking power less to shape policy than to set himself and his party up for the next elections.
-
-
-4. [Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.](https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html)
-
-Rarely have the divisions of the Western alliance been on display quite as vividly as they were at the Group of 20 summit, hosted by President Trump.
+The video shows Olivia Kim Quinn and an off-duty federal agent engaging in a driving confrontation that ends in Ms. Quinn’s death. The authorities said they were assessing whether the shooting could be considered self-defense.
 
 
-5. [The Breakout Stars of 2026](https://www.nytimes.com/2026/12/15/arts/breakout-stars-2026-music-tv-movies.html)
+4. [Why Some Viewers Say They Left ‘60 Minutes’: ‘Trust, Leadership, Bias’](https://www.nytimes.com/2026/12/15/business/media/cbs-60-minutes-bari-weiss-ratings.html)
 
-Unfiltered, self-made, impossible to ignore: the artists who reshaped the conversation this year.
-
-
-6. [I Enrolled an A.I. Agent in College. It Just Graduated.](https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html)
-
-Education is hurtling toward an existential crisis.
+Ratings are down from last season, and a survey by Skydance, CBS’s owner, showed some viewers disapproved of the news division’s direction under Bari Weiss and David Ellison.
 
 
-7. [F.D.A. Approves Blood Test to Detect Multiple Cancers](https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html)
+5. [Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html)
 
-The test, Galleri, is already sold in the United States, but the approval could open the door for wider use. Many cancer specialists say it has not been proven to benefit patients.
-
-
-8. [Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll](https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html)
-
-The case could serve as a major test of whether the president can be shielded from liability for actions taken in office.
+The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees.
 
 
-9. [The Universities Coming Out Ahead Under Trump](https://www.nytimes.com/2026/12/14/us/the-universities-coming-out-ahead-under-trump.html)
+6. [How Hackers Are Stealing Your Deepest Secrets](https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html)
 
-The Trump administration has slashed research funding at a wide set of universities. But some others are raking in research dollars related to the president’s priorities.
+They are using artificial intelligence to find easy targets, extract compromising information, and shake down patients and consumers.
 
 
-10. [Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will](https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html)
+7. [Face-Lift ‘Journeys’ Show the Mess Between Before and After](https://www.nytimes.com/2026/12/16/style/face-lift-journeys-social-media-posting.html)
 
-Most of the billionaire’s wealth — and all of his Berkshire Hathaway stock — went to charity. But his will also spells out a range of beneficiaries.
+Plastic surgery patients are posting through the recovery process — sutures, drains, swelling and all.
+
+
+8. [Married to Warren Buffett, From 1,400 Miles Away](https://www.nytimes.com/2026/12/16/style/susie-buffett-legacy.html)
+
+Susie Buffett was married to the “Oracle of Omaha” for 52 years, through affairs and homes in different cities. Her influence is seen in the way the bulk of his $160 billion fortune will be given away.
+
+
+9. [A Custody Battle Like No Other](https://www.nytimes.com/2026/12/14/us/custody-battle-foster-parents-twins-winquist-lewis.html)
+
+A court decides the fate of 3-year-old twins at the center of a fight between foster parents and a 69-year-old mother of 13.
+
+
+10. [Howard Lutnick, Why Did You Fail America?](https://www.nytimes.com/2026/12/16/opinion/howard-lutnick-nvidia-hearing.html)
+
+The Lutnick hearing should be merely the next step in the federal investigation of Nvidia.
 
 
