@@ -1,13 +1,13 @@
-## 📰 NYTimes Most Popular (Updated: 2026-12-18 23:29:10)
+## 📰 NYTimes Most Popular (Updated: 2026-12-19 04:45:29)
 
-1. [Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law](https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html)
+1. [Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back](https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html)
 
-The measure would compel the release of new files from the Jeffrey Epstein investigation. Lawmakers vowed to swiftly override the veto.
+In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.
 
 
-2. [At Turning Point Gathering in Phoenix, Conservatives Say They Are Disappointed With Trump](https://www.nytimes.com/2026/12/17/us/politics/trump-turning-point-epstein.html)
+2. [Nice Sweater. Horrifying Backstory.](https://www.nytimes.com/2026/12/18/opinion/christmas-gifts-fashion-sweatshops-bangladesh.html)
 
-The first day of the annual convention was supposed to focus on uniting Republicans, but it unfolded as President Trump fought with his own party over the Epstein files.
+A story that starts half a world away is closer than it seems.
 
 
 3. [For Trump, the Reckoning Is Almost Here](https://www.nytimes.com/2026/12/18/opinion/maga-democrats-trump-money-accountability.html)
@@ -15,38 +15,38 @@ The first day of the annual convention was supposed to focus on uniting Republic
 Democrats have to figure out how to redress this administration’s iniquities without getting stuck in a partisan tit-for-tat.
 
 
-4. [Arkansas Supreme Court Suspends Chief Justice for ‘Irreparable Harm’](https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-suspend-chief-justice-karen-baker.html)
+4. [At Turning Point Gathering in Phoenix, Conservatives Say They Are Disappointed With Trump](https://www.nytimes.com/2026/12/17/us/politics/trump-turning-point-epstein.html)
 
-The son of the chief justice, Karen R. Baker, had potentially benefited in a bar exam rigging scheme that has rocked the state’s legal system.
-
-
-5. [Six Minutes That Transformed a Subway Ride Into a Fatal Encounter](https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-subway-attack-encounter.html)
-
-Videos taken from multiple angles show the moments that led from adolescent horsing around to the killing of Liang Jiecai.
+The first day of the annual convention was supposed to focus on uniting Republicans, but it unfolded as President Trump fought with his own party over the Epstein files.
 
 
-6. [This Talk-Show Host Is Dying. And She Wants Everyone to Discuss It.](https://www.nytimes.com/2026/12/16/us/diane-rehm-npr-cancer-medically-assisted-death.html)
+5. [Rebuke After Rebuke of Trump Reveals a G.O.P. Rebellion in Washington](https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html)
 
-Diane Rehm, a former NPR talk-show host, still does Pilates and goes to dinner parties, while she discusses her plan to use medical aid in dying.
-
-
-7. [Read Trump’s Message Vetoing the Epstein Files Bill](https://www.nytimes.com/interactive/2026/12/17/us/politics/trump-epstein-veto.html)
-
-President Trump sent his veto late Wednesday night, minutes before the bill was to become law.
+Lawmakers overrode a veto, grilled the president’s commerce secretary and derailed his loyalist nominee for a key post. Few Republicans expressed concern about incurring his wrath.
 
 
-8. [15-Year-Old Girl Is Released While She Awaits Hearing in Subway Assault](https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-15-year-old-released-subway-attack.html)
+6. [The House of Lords Survived Centuries. Is This How It Ends?](https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html)
 
-The girl had been held in detention after her arrest in connection with the assault on Liang Jiecai. She faces a fact-finding hearing, the equivalent of a trial, at a later date.
-
-
-9. [New York City Passes Bill to Limit Amazon’s Outsourcing of Deliveries](https://www.nytimes.com/2026/12/17/nyregion/amazon-delivery-mamdani-nyc-regulations.html)
-
-The City Council approved a bill, backed by Mayor Zohran Mamdani and vigorously opposed by Amazon, that will regulate the company’s delivery practices.
+The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors.
 
 
-10. [Tucker Carlson Minus the Wit](https://www.nytimes.com/2026/12/17/opinion/vance-trump-rubio-populism-presidency.html)
+7. [We’re About to Find Out Just How Much Scientific Research Is Fraudulent](https://www.nytimes.com/2026/12/18/opinion/science-ai-misconduct.html)
 
-Another makeover will not improve his chances of becoming president.
+With the rise of A.I., scientists can no longer afford to ignore the growing problems that have plagued research for decades.
+
+
+8. [Edith Eva Eger Hid Her Holocaust Past Until She Couldn’t Any Longer](https://www.nytimes.com/interactive/2026/12/18/magazine/edith-eva-eger-psychologist.html)
+
+For years, she never spoke of her experience at Auschwitz. Then a book changed her life.
+
+
+9. [We Spoke to the AfD. It’s Bad, but Not in the Way You Think.](https://www.nytimes.com/2026/12/18/opinion/germany-afd-foreign-policy.html)
+
+It’s bad, but not in the way some people fear.
+
+
+10. [The First Lady Has Done Something Remarkable](https://www.nytimes.com/2026/12/17/opinion/melania-trump-first-lady-ukraine.html)
+
+Melania Trump is quietly transforming the parameters of the first lady’s role.
 
 
