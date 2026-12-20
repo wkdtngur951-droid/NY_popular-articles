@@ -1,52 +1,52 @@
-## 📰 NYTimes Most Popular (Updated: 2026-12-20 14:14:32)
+## 📰 NYTimes Most Popular (Updated: 2026-12-20 19:11:05)
 
-1. [Flashback: Your Weekly History Quiz, Dec. 19, 2026](https://www.nytimes.com/interactive/2026/12/18/upshot/flashback.html)
+1. [U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions](https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html)
 
-Can you sort 8 historical events?
-
-
-2. [This Democrat Won by Doing the Opposite of What His Party Advised](https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html)
-
-Randy Villegas ran for Congress in a California district long held by a Republican and won by 36 points. He has some theories about what worked.
+The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.
 
 
-3. [Vance Is Jeered During Speech at Conservative Conference](https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html)
+2. [Stephen and Katie Miller Host the Trump Elite Behind the Gates](https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html)
 
-Vice President JD Vance spoke on Saturday at Turning Point USA’s annual gathering, where he was met with repeated interruptions and hit back at his Republican critics.
-
-
-4. [Putin’s Alternative Battlefield Reality](https://www.nytimes.com/interactive/2026/12/19/world/europe/putin-russia-ukraine-war-frontline-maps.html)
-
-For years, Putin has overstated Russian advancements on the battlefield. But his recent claims have reached new extremes.
+“Probably 60 percent of D.C. affirmatively hates us,’’ said Attorney General Todd Blanche, explaining why the Millers’ military base home has become a Trump green zone and social hub.
 
 
-5. [U.S. Measles Cases Are Surging](https://www.nytimes.com/2026/12/18/well/measles-cases-wisconsin-outbreaks.html)
-
-The spike in infections is being driven largely by outbreaks in Wisconsin, a state with one of the lowest vaccination rates in the nation.
-
-
-6. [Trump Isn’t the Only President That Jensen Huang Pushed on China](https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html)
-
-New accounts of the Nvidia chief’s campaign against export controls during the Biden administration show how aggressive he has been in pushing back on national security concerns about chip sales abroad.
-
-
-7. [Trump Is Scrooged](https://www.nytimes.com/2026/12/19/opinion/trump-epstein-files-house-democrats.html)
+3. [Trump Is Scrooged](https://www.nytimes.com/2026/12/19/opinion/trump-epstein-files-house-democrats.html)
 
 The president doesn’t have a ghost of a chance with Democrats coming into power.
 
 
-8. [State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat](https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html)
-
-More than 4,400 Somalis without green cards could be forced to leave the country.
-
-
-9. [Congress Gives Final Approval to Landmark College Sports Bill](https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html)
+4. [Congress Gives Final Approval to Landmark College Sports Bill](https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html)
 
 The Senate passed the legislation, clearing it for President Trump’s signature, in an effort to stem what lawmakers described as chaos in the world of college sports.
 
 
-10. [Six Minutes That Transformed a Subway Ride Into a Fatal Encounter](https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-subway-attack-encounter.html)
+5. [Putin’s Alternative Battlefield Reality](https://www.nytimes.com/interactive/2026/12/19/world/europe/putin-russia-ukraine-war-frontline-maps.html)
 
-Videos taken from multiple angles show the moments that led from adolescent horsing around to the killing of Liang Jiecai.
+For years, Putin has overstated Russian advancements on the battlefield. But his recent claims have reached new extremes.
+
+
+6. [Flashback: Your Weekly History Quiz, Dec. 19, 2026](https://www.nytimes.com/interactive/2026/12/18/upshot/flashback.html)
+
+Can you sort 8 historical events?
+
+
+7. [The MAGA Bubble on the Beach, Where Trumpism Lives On](https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html)
+
+Republicans devoted to President Trump retained control of the City Council in Huntington Beach, Calif., long a conservative enclave in a liberal state. Mindful of the sweeping Democratic gains all around them, they pledge to govern with more comity.
+
+
+8. [F.B.I. Knew He Was Innocent, but Let Him Go to Prison for 30 Years Anyway](https://www.nytimes.com/2026/12/19/us/joseph-salvati-dead.html)
+
+Joe Salvati has died at 94. He was awarded $29 million in damages for F.B.I. agents’ handling of his case.
+
+
+9. [The Supreme Court’s Memo to the Department of Justice, Annotated](https://www.nytimes.com/interactive/2026/12/19/us/supreme-court-memo-doj-leak.html)
+
+Our reporters annotated a Supreme Court memo to the Justice Department about an investigation into who leaked a draft of the court’s 2022 opinion on abortion.
+
+
+10. [For Trump, the Reckoning Is Almost Here](https://www.nytimes.com/2026/12/18/opinion/maga-democrats-trump-money-accountability.html)
+
+Democrats have to figure out how to redress this administration’s iniquities without getting stuck in a partisan tit-for-tat.
 
 
