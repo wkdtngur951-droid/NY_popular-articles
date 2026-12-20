@@ -1,52 +1,52 @@
-## 📰 NYTimes Most Popular (Updated: 2026-12-20 01:45:27)
+## 📰 NYTimes Most Popular (Updated: 2026-12-20 07:50:06)
 
-1. [Stephen and Katie Miller Host the Trump Elite Behind the Gates](https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html)
+1. [This Democrat Won by Doing the Opposite of What His Party Advised](https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html)
 
-“Probably 60 percent of D.C. affirmatively hates us,’’ said Attorney General Todd Blanche, explaining why the Millers’ military base home has become a Trump green zone and social hub.
-
-
-2. [The Supreme Court’s Memo to the Department of Justice, Annotated](https://www.nytimes.com/interactive/2026/12/19/us/supreme-court-memo-doj-leak.html)
-
-Our reporters annotated a Supreme Court memo to the Justice Department about an investigation into who leaked a draft of the court’s 2022 opinion on abortion.
+Randy Villegas ran for Congress in a California district long held by a Republican and won by 36 points. He has some theories about what worked.
 
 
-3. [Trump Isn’t the Only President That Jensen Huang Pushed on China](https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html)
+2. [Six Minutes That Transformed a Subway Ride Into a Fatal Encounter](https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-subway-attack-encounter.html)
 
-New accounts of the Nvidia chief’s campaign against export controls during the Biden administration show how aggressive he has been in pushing back on national security concerns about chip sales abroad.
-
-
-4. [For Trump, the Reckoning Is Almost Here](https://www.nytimes.com/2026/12/18/opinion/maga-democrats-trump-money-accountability.html)
-
-Democrats have to figure out how to redress this administration’s iniquities without getting stuck in a partisan tit-for-tat.
+Videos taken from multiple angles show the moments that led from adolescent horsing around to the killing of Liang Jiecai.
 
 
-5. [F.B.I. Knew He Was Innocent, but Let Him Go to Prison for 30 Years Anyway](https://www.nytimes.com/2026/12/19/us/joseph-salvati-dead.html)
+3. [F.B.I. Knew He Was Innocent, but Let Him Go to Prison for 30 Years Anyway](https://www.nytimes.com/2026/12/19/us/joseph-salvati-dead.html)
 
 Joe Salvati has died at 94. He was awarded $29 million in damages for F.B.I. agents’ handling of his case.
 
 
-6. [The Man Standing Between Trump and His Judges](https://www.nytimes.com/2026/12/19/opinion/sheldon-whitehouse-senate-judiciary.html)
-
-The Senate has the last word on judges. Sheldon Whitehouse appears to be itching to exercise his authority.
-
-
-7. [Secret Supreme Court Memo Shows Battle With Justice Dept. Over Dobbs Leak Inquiry](https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html)
+4. [Secret Supreme Court Memo Shows Battle With Justice Dept. Over Dobbs Leak Inquiry](https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html)
 
 Concern at the court is so great that it pushed prosecutors to limit questions — and hired its own outside lawyer.
 
 
-8. [U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions](https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html)
-
-The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.
-
-
-9. [Putin’s Alternative Battlefield Reality](https://www.nytimes.com/interactive/2026/12/19/world/europe/putin-russia-ukraine-war-frontline-maps.html)
+5. [Putin’s Alternative Battlefield Reality](https://www.nytimes.com/interactive/2026/12/19/world/europe/putin-russia-ukraine-war-frontline-maps.html)
 
 For years, Putin has overstated Russian advancements on the battlefield. But his recent claims have reached new extremes.
 
 
-10. [State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat](https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html)
+6. [Flashback: Your Weekly History Quiz, Dec. 19, 2026](https://www.nytimes.com/interactive/2026/12/18/upshot/flashback.html)
 
-More than 4,400 Somalis without green cards could be forced to leave the country.
+Can you sort 8 historical events?
+
+
+7. [At Turning Point Gathering in Phoenix, Conservatives Say They Are Disappointed With Trump](https://www.nytimes.com/2026/12/17/us/politics/trump-turning-point-epstein.html)
+
+The first day of the annual convention was supposed to focus on uniting Republicans, but it unfolded as President Trump fought with his own party over the Epstein files.
+
+
+8. [The Supreme Court’s Memo to the Department of Justice, Annotated](https://www.nytimes.com/interactive/2026/12/19/us/supreme-court-memo-doj-leak.html)
+
+Our reporters annotated a Supreme Court memo to the Justice Department about an investigation into who leaked a draft of the court’s 2022 opinion on abortion.
+
+
+9. [U.S. Measles Cases Are Surging](https://www.nytimes.com/2026/12/18/well/measles-cases-wisconsin-outbreaks.html)
+
+The spike in infections is being driven largely by outbreaks in Wisconsin, a state with one of the lowest vaccination rates in the nation.
+
+
+10. [U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions](https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html)
+
+The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.
 
 
