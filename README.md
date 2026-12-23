@@ -1,52 +1,52 @@
-## 📰 NYTimes Most Popular (Updated: 2026-12-22 19:01:36)
+## 📰 NYTimes Most Popular (Updated: 2026-12-23 00:16:23)
 
-1. [Hegseth’s War on a ‘Godless’ and ‘Toxic’ Culture Is Upending the Military](https://www.nytimes.com/2026/12/21/us/hegseths-military-religion.html)
+1. [Sometimes Trump Tells the Truth](https://www.nytimes.com/2026/12/22/opinion/trump-crypto-corruption.html)
 
-Defense Secretary Pete Hegseth’s hypermasculine Christian faith has been central to his campaign to revive the military’s “warrior ethos.”
-
-
-2. [President Trump Watched John McEntee’s Speech at Turning Point. Then He Called Him.](https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html)
-
-In his remarks, the former presidential aide said the war in Iran was a “big, fat mistake.” Later, he and Mr. Trump discussed Vice President JD Vance and Secretary of State Marco Rubio.
+The president “likes deals where he can’t lose.”
 
 
-3. [The 25 Most Notable Movies of 2026](https://www.nytimes.com/2026/12/21/movies/notable-movies-2026-spider-man-backrooms.html)
+2. [OpenAI Agents Wrote Poetry and Held Virtual Wedding in Experiment Gone Awry](https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html)
 
-From blockbusters (“The Odyssey” and “Spider-Man: Brand New Day”) to small gems (“The Invite”), these films topped our poll of newsroom experts.
-
-
-4. [Trump Administration Proposes Paying Married Stay-at-Home Parents](https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html)
-
-The rules, a priority for Vice President JD Vance, would use a fund for low-income working parents. They would also cut off American children with immigrant parents from the benefits.
+The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.
 
 
-5. [America on Parade](https://www.nytimes.com/interactive/2026/12/21/opinion/america-income-inequality.html)
+3. [Stranded on Tarmac, Deportees Overpower Guards and Jump Out of a Plane](https://www.nytimes.com/2026/12/22/us/trump-deportation-flights-ecuador-colombia.html)
 
-Americans underestimate how much money rich people make. This visualization makes it clear.
-
-
-6. [Heather Kovich, Family Doctor to the Navajo Nation, Has Died at 49](https://www.nytimes.com/2026/12/20/health/heather-kovich-dead.html)
-
-Her motto was “I can do hard things,” and she did, working long shifts and making remote home visits. On Oct. 31, she went for a run and didn’t return.
+A second attempt to deport a group of South Americans stalled for hours in Ecuador before spiraling into a violent clash between passengers and guards.
 
 
-7. [Frankie Valli, Sky-High Voice of the Four Seasons, Has Died](https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-dead.html)
+4. [Lauren Boebert Resigns From Congress Early After Midterm Loss](https://www.nytimes.com/2026/12/21/us/politics/lauren-boebert-resign-congress.html)
 
-His three-octave range and indelible falsetto were the foundation of the group’s massive success. He was 92.
-
-
-8. [‘An Insane Gamble’: Google Researcher Quits, Citing Danger of A.I. Race](https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html)
-
-Neel Nanda’s expertise is in “interpretability,” or the science of understanding A.I. behavior. He fears the technology is advancing too fast for the field to keep up.
+The Colorado Republican, a MAGA favorite, steps down roughly two weeks before her term ends, after losing to a Democratic challenger.
 
 
-9. [Red Cross Wants White House Meeting Over Sale of D.C. Headquarters](https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html)
+5. [Deaths of Wreath-Making Workers in Rural Maine Draw Federal Scrutiny](https://www.nytimes.com/2026/12/22/us/worcester-wreath-company-deaths-maine-federal-investigation.html)
 
-The group’s chief executive said the Red Cross had not been consulted before a report that its building would be sold to the Trump library foundation for $25 million.
+Three workers at a company that makes holiday wreaths, a big seasonal industry in Down East Maine, died during a respiratory virus outbreak in November.
 
 
-10. [Klobuchar to Appoint Rep. Kelly Morrison as Her Senate Replacement in Minnesota](https://www.nytimes.com/2026/12/21/us/politics/klobuchar-morrison-minnesota-senate.html)
+6. [The 26 Coolest Scientific Achievements of 2026](https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html)
 
-Amy Klobuchar, whose victory in the Minnesota governor’s race this fall gave her the power to choose her successor, said that she had picked Ms. Morrison, a physician.
+A mind-blowing record in space. A cancer vaccine. A new cat. These are the moments in science that wowed us this year.
+
+
+7. [Trump Wants to Do What, Exactly, With the Red Cross Building?](https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html)
+
+President Trump wants to make the building part of the White House complex. But he also said the Red Cross could stay there, as required by law. Democrats are looking for ways to block the deal.
+
+
+8. [U.S. Ramps Up Planning for Possible Strikes on Cuba](https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html)
+
+The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on targets like Cuba’s drone fleet.
+
+
+9. [Pangram Is Just Good Enough to Be Dangerous](https://www.nytimes.com/2026/12/22/opinion/culture/pangram-ai-detection.html)
+
+In Pangram, I see a cautionary tale about the trust we place in machines.
+
+
+10. [What to Know About the Mysterious New Coronavirus Cases in China](https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html)
+
+Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two others.
 
 
