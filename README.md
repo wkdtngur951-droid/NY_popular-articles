@@ -1,52 +1,52 @@
-## 📰 NYTimes Most Popular (Updated: 2026-12-23 06:59:17)
+## 📰 NYTimes Most Popular (Updated: 2026-12-23 14:47:04)
 
-1. [President Trump Watched John McEntee’s Speech at Turning Point. Then He Called Him.](https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html)
+1. [Candice Bergen Bids Farewell to Her Central Park-Facing Home](https://www.nytimes.com/2026/12/21/realestate/candice-bergen-celebrity-home-sales-listings.html)
 
-In his remarks, the former presidential aide said the war in Iran was a “big, fat mistake.” Later, he and Mr. Trump discussed Vice President JD Vance and Secretary of State Marco Rubio.
-
-
-2. [Red Cross Wants White House Meeting Over Sale of D.C. Headquarters](https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html)
-
-The group’s chief executive said the Red Cross had not been consulted before a report that its building would be sold to the Trump library foundation for $25 million.
+Kenneth Griffin sold his Manhattan duplex to Woody Johnson, the football great Fran Tarkenton splurged on a Florida mansion and Kristen Wiig’s latest flip flopped.
 
 
-3. [What to Know About the Mysterious New Coronavirus Cases in China](https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html)
-
-Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two others.
-
-
-4. [Pangram Is Just Good Enough to Be Dangerous](https://www.nytimes.com/2026/12/22/opinion/culture/pangram-ai-detection.html)
-
-In Pangram, I see a cautionary tale about the trust we place in machines.
-
-
-5. [C.D.C. Announces Strategy for U.S. to Regain Measles-Elimination Status](https://www.nytimes.com/2026/12/22/health/cdc-measles-elimination-plan.html)
-
-The plan, which could take years to achieve, includes boosting vaccination rates and restoring trust in public health.
-
-
-6. [Bedtime Stories, Sermons and Other Things You Shouldn’t Automate](https://www.nytimes.com/2026/12/22/opinion/ai-memory-monks.html)
-
-Medieval wisdom can help us make thoughtful choices about what we allow to fill our inner lives.
-
-
-7. [Stranded on Tarmac, Deportees Overpower Guards and Jump Out of a Plane](https://www.nytimes.com/2026/12/22/us/trump-deportation-flights-ecuador-colombia.html)
+2. [Stranded on Tarmac, Deportees Overpower Guards and Jump Out of a Plane](https://www.nytimes.com/2026/12/22/us/trump-deportation-flights-ecuador-colombia.html)
 
 A second attempt to deport a group of South Americans stalled for hours in Ecuador before spiraling into a violent clash between passengers and guards.
 
 
-8. [Corey Lewandowski Under Scrutiny for Showing D.H.S. Badge at Hotel After Leaving Government](https://www.nytimes.com/2026/12/22/us/politics/corey-lewandowski-homeland-security-video-noem.html)
+3. [The 26 Coolest Scientific Achievements of 2026](https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html)
 
-Mr. Lewandowski displayed the badge in an effort to access a D.C. hotel room where Kristi Noem, the former secretary of homeland security, was staying, according to people with knowledge of an internal investigation.
-
-
-9. [Sometimes Trump Tells the Truth](https://www.nytimes.com/2026/12/22/opinion/trump-crypto-corruption.html)
-
-The president “likes deals where he can’t lose.”
+A mind-blowing record in space. A cancer vaccine. A new cat. These are the moments in science that wowed us this year.
 
 
-10. [Lauren Boebert Resigns From Congress Early After Midterm Loss](https://www.nytimes.com/2026/12/21/us/politics/lauren-boebert-resign-congress.html)
+4. [Lauren Boebert Resigns From Congress Early After Midterm Loss](https://www.nytimes.com/2026/12/21/us/politics/lauren-boebert-resign-congress.html)
 
 The Colorado Republican, a MAGA favorite, steps down roughly two weeks before her term ends, after losing to a Democratic challenger.
+
+
+5. [Trump Wants to Do What, Exactly, With the Red Cross Building?](https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html)
+
+President Trump wants to make the building part of the White House complex. But he also said the Red Cross could stay there, as required by law. Democrats are looking for ways to block the deal.
+
+
+6. [U.S. Ramps Up Planning for Possible Strikes on Cuba](https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html)
+
+The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on targets like Cuba’s drone fleet.
+
+
+7. [Red Cross Wants White House Meeting Over Sale of D.C. Headquarters](https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html)
+
+The group’s chief executive said the Red Cross had not been consulted before a report that its building would be sold to the Trump library foundation for $25 million.
+
+
+8. [U.S. Chips Powered Iranian Drones That Attacked American Forces](https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html)
+
+Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.
+
+
+9. [What to Know About the Mysterious New Coronavirus Cases in China](https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html)
+
+Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two others.
+
+
+10. [‘Unnecessary and Unwise’: China, Europe and Japan Blast U.S. Chip Curbs](https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html)
+
+Legislation awaiting President Trump’s approval would make it harder for countries to buy advanced American technology.
 
 
