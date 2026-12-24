@@ -1,33 +1,33 @@
-## 📰 NYTimes Most Popular (Updated: 2026-12-23 20:30:33)
+## 📰 NYTimes Most Popular (Updated: 2026-12-24 01:16:38)
 
-1. [The 26 Coolest Scientific Achievements of 2026](https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html)
+1. [Clint Eastwood, Tough Guy Titan of Hollywood, Dies at 96](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html)
 
-A mind-blowing record in space. A cancer vaccine. A new cat. These are the moments in science that wowed us this year.
-
-
-2. [What to Know About the Mysterious New Coronavirus Cases in China](https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html)
-
-Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two others.
+The star of “Dirty Harry” and “Unforgiven” and an Oscar-winning director and producer, he reigned for decades as a signature figure in moviemaking.
 
 
-3. [Sometimes Trump Tells the Truth](https://www.nytimes.com/2026/12/22/opinion/trump-crypto-corruption.html)
+2. [I Saw the Financial Crisis Coming. Here’s What I Make of This Moment.](https://www.nytimes.com/2026/12/23/opinion/ai-safety-financial-crisis.html)
 
-The president “likes deals where he can’t lose.”
-
-
-4. [Lauren Boebert Resigns From Congress Early After Midterm Loss](https://www.nytimes.com/2026/12/21/us/politics/lauren-boebert-resign-congress.html)
-
-The Colorado Republican, a MAGA favorite, steps down roughly two weeks before her term ends, after losing to a Democratic challenger.
+The 2008 financial crisis reveals a lot about the risks of artificial intelligence and also shows how to lessen them.
 
 
-5. [U.S. Chips Powered Iranian Drones That Attacked American Forces](https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html)
+3. [The Chaos of Amazon Is Staring Right at Us](https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html)
 
-Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.
+Consumers rely on the site more than ever. But actually shopping on Amazon can be maddening.
 
 
-6. [On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government](https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html)
+4. [Welcome to the Clermont Lounge, Where Older Strippers ‘Go to Live’](https://www.nytimes.com/2026/12/22/style/atlanta-clermont-lounge-dancers.html)
 
-The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.
+Dancers in their 50s, 60s and even 70s have dominated this stage in Atlanta, where in fishnets and heels, they show customers how to get old and stay young.
+
+
+5. [Deaths of Wreath-Making Workers in Rural Maine Draw Federal Scrutiny](https://www.nytimes.com/2026/12/22/us/worcester-wreath-company-deaths-maine-federal-investigation.html)
+
+Three workers at a company that makes holiday wreaths, a big seasonal industry in Down East Maine, died during a respiratory virus outbreak in November.
+
+
+6. [Emirati Royal Pulls Investment in Trump Family Crypto Firm](https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html)
+
+Sheikh Tahnoon, a member of the Emirati ruling family, divested from World Liberty Financial as the U.A.E. braces for heightened scrutiny from Congress next year.
 
 
 7. [Corey Lewandowski Under Scrutiny for Showing D.H.S. Badge at Hotel After Leaving Government](https://www.nytimes.com/2026/12/22/us/politics/corey-lewandowski-homeland-security-video-noem.html)
@@ -35,18 +35,18 @@ The former prime minister took his campaign to the American airwaves shortly bef
 Mr. Lewandowski displayed the badge in an effort to access a D.C. hotel room where Kristi Noem, the former secretary of homeland security, was staying, according to people with knowledge of an internal investigation.
 
 
-8. [President Trump Watched John McEntee’s Speech at Turning Point. Then He Called Him.](https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html)
+8. [The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred](https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html)
 
-In his remarks, the former presidential aide said the war in Iran was a “big, fat mistake.” Later, he and Mr. Trump discussed Vice President JD Vance and Secretary of State Marco Rubio.
-
-
-9. [‘Unnecessary and Unwise’: China, Europe and Japan Blast U.S. Chip Curbs](https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html)
-
-Legislation awaiting President Trump’s approval would make it harder for countries to buy advanced American technology.
+One year after the U.S. ousted Nicolás Maduro, Venezuela’s political future is being shaped in Washington. President Trump has sidelined the country’s democratic opposition in favor of an unelected leader willing to meet his demands.
 
 
-10. [C.D.C. Announces Strategy for U.S. to Regain Measles Elimination Status](https://www.nytimes.com/2026/12/22/health/cdc-measles-elimination-plan.html)
+9. [Stranded on Tarmac, Deportees Overpower Guards and Jump Out of a Plane](https://www.nytimes.com/2026/12/22/us/trump-deportation-flights-ecuador-colombia.html)
 
-The plan, which could take years to achieve, includes boosting vaccination rates and restoring trust in public health.
+A second attempt to deport a group of South Americans stalled for hours in Ecuador before spiraling into a violent clash between passengers and guards.
+
+
+10. [Trump Wants to Do What, Exactly, With the Red Cross Building?](https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html)
+
+President Trump wants to make the building part of the White House complex. But he also said the Red Cross could stay there, as required by law. Democrats are looking for ways to block the deal.
 
 
