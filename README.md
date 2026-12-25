@@ -1,52 +1,52 @@
-## 📰 NYTimes Most Popular (Updated: 2026-12-25 10:06:25)
+## 📰 NYTimes Most Popular (Updated: 2026-12-25 17:33:39)
 
-1. [Decades Apart, Jane Does Who Fought Fraternities Tell the Same Story](https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html)
+1. [‘Harry Potter’ Used to Be Magic. Now It’s Toxic.](https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html)
 
-The Times analyzed 15 years of lawsuits against fraternities and universities across the country, many filed by women named only as Jane Doe.
-
-
-2. [OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding](https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html)
-
-An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.
+The ‘Harry Potter’ author has alienated many Potterphiles. Many of those fans now have kids. What’s a parent to do?
 
 
-3. [How Mental Health Changes in Old Age](https://www.nytimes.com/2026/12/23/well/mind/mental-health-aging-signs-treatments.html)
+2. [Trump Is Helping Exactly One Type of Struggling American](https://www.nytimes.com/2026/12/25/opinion/farm-bill-fuel-prices.html)
 
-The later decades can take an emotional toll. Here’s what to know and look out for.
-
-
-4. [Trump’s Ballroom Project Exposed Closely Guarded White House Secrets](https://www.nytimes.com/interactive/2026/12/24/us/trump-white-house-ballroom-east-wing-bunker-security.html)
-
-The precise locations of a historic bomb shelter and other hidden White House structures were revealed during excavation for the president’s East Wing ballroom.
+The farm safety net has become a bottomless cookie jar.
 
 
-5. [A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test](https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html)
-
-As Apollo 8, returning from the moon, took a photo of Earth, it captured the glint of a Chinese nuclear test — a remarkable convergence that had gone unnoticed for nearly 60 years.
-
-
-6. [My Investigation Into This Strange British Christmas Sandwich](https://www.nytimes.com/2026/12/24/opinion/apple-crumble-sandwich-christmas-britain-food.html)
-
-While we may play with what goes in the middle, we remain committed to tradition: Our innovation must exist within the boundaries of bread.
-
-
-7. [Storm Drenches East Coast, With Rainfall Predicted Into Christmas Morning](https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html)
-
-High winds briefly halted flights at airports in the New York City area, with some travelers experiencing delays of over two hours.
-
-
-8. [When Can We Say We Overreacted About Smartphones?](https://www.nytimes.com/2026/12/23/opinion/smartphones-social-media-teenagers.html)
-
-The social-media theory of teenage despair is falling apart.
-
-
-9. [Giant Mosaic Is Unearthed at School Where Aristotle May Have Taught](https://www.nytimes.com/2026/12/24/world/mosaic-aristotle-alexander-the-great-school.html)
+3. [Giant Mosaic Is Unearthed at School Where Aristotle May Have Taught](https://www.nytimes.com/2026/12/24/world/mosaic-aristotle-alexander-the-great-school.html)
 
 The ancient artwork, depicting a garden of paradise, adorned the school in northern Greece where Aristotle is said to have tutored the boy who became Alexander the Great.
 
 
-10. [Thomas L. Friedman on the ‘Shock and Dread’ Gripping the Gulf](https://www.nytimes.com/2026/12/24/opinion/iran-war-trump-democrats.html)
+4. [How Trump Found a U.N. Partner for His Deportation Campaign](https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html)
 
-What a columnist learned on a recent trip to the region.
+Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.
+
+
+5. [Trump’s Ballroom Project Exposed Closely Guarded White House Secrets](https://www.nytimes.com/interactive/2026/12/24/us/trump-white-house-ballroom-east-wing-bunker-security.html)
+
+The precise locations of a historic bomb shelter and other hidden White House structures were revealed during excavation for the president’s East Wing ballroom.
+
+
+6. [Storm Drenches East Coast, With Rainfall Predicted Into Christmas Morning](https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html)
+
+High winds briefly halted flights at airports in the New York City area, with some travelers experiencing delays of over two hours.
+
+
+7. [Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe](https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html)
+
+Like Armenia and Moldova, Serbia is facing uncomfortable questions about the threat posed by its longtime partner.
+
+
+8. [OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding](https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html)
+
+An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.
+
+
+9. [Clint Eastwood’s 51-Year Parking Spot Said Everything About a Hollywood Era](https://www.nytimes.com/2026/12/23/business/media/clint-eastwood-hollywood-warner-bros.html)
+
+He was an auteur with an accountant’s temperament, a filmmaker Warner Bros. could afford to bet on over the long haul, giving him creative latitude.
+
+
+10. [Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court](https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html)
+
+McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.
 
 
