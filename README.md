@@ -1,52 +1,52 @@
-## 📰 NYTimes Most Popular (Updated: 2026-12-27 19:32:17)
+## 📰 NYTimes Most Popular (Updated: 2026-12-27 23:37:52)
 
-1. [Trump Doesn’t Talk About Future Generations. It’s Weird.](https://www.nytimes.com/2026/12/26/opinion/politicians-children-future-generations.html)
+1. [An Arrest Is Made 56 Years After the Killing of a Colorado Cheerleader](https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html)
 
-Our leaders used to talk about our children all the time. Now they almost never do.
-
-
-2. [This Cottage in Ireland Can Be Yours for $32](https://www.nytimes.com/2026/12/24/realestate/ireland-christmas-day-house-raffle.html)
-
-In Ireland, where homeowners are turning to raffles to sell their homes, the dream of homeownership is becoming a game of chance — and a conundrum for gambling regulators.
+The 15-year-old girl’s body was found in a canyon the day after she disappeared in 1970. Last week, a 75-year-old man was arrested in connection with her death.
 
 
-3. [‘Harry Potter’ Used to Be Magic. Now It’s Toxic.](https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html)
-
-The ‘Harry Potter’ author has alienated many Potterphiles. Many of those fans now have kids. What’s a parent to do?
-
-
-4. [G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push](https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html)
-
-Marginalized during the Trump era, old-school, small-government Republicans are hoping to wrest back influence before the 2028 presidential election.
-
-
-5. [Why Are We Showering Money on Our Wealthiest Generation?](https://www.nytimes.com/2026/12/26/opinion/social-security-medicare-inequality-taxes-wealthy.html)
+2. [Why Are We Showering Money on Our Wealthiest Generation?](https://www.nytimes.com/2026/12/26/opinion/social-security-medicare-inequality-taxes-wealthy.html)
 
 We must fix Social Security because it is increasingly showering our tax dollars on our richest Americans.
 
 
-6. [The New York Times News Quiz, December 25, 2026](https://www.nytimes.com/quiz/2026/12/25/briefing/weekly-news-quiz.html)
+3. [Subpoena Fight Reveals a Sweeping Federal Inquiry Into Ilhan Omar](https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html)
 
-Did you follow the news this week? Take our quiz to see how well you stack up with other Times readers.
-
-
-7. [The Original ‘Sex and the City’ Book Was No Fairy Tale](https://www.nytimes.com/2026/12/26/opinion/sex-and-the-city-candace-bushnell-book-observer.html)
-
-Candace Bushnell’s New York Observer columns gave us a different picture of the 1990s.
+A grand jury subpoena issued to a Virginia woman is one of at least 80 connected to a sprawling criminal investigation of Ms. Omar’s immigration history.
 
 
-8. [Trump’s Ballroom Project Exposed Closely Guarded White House Secrets](https://www.nytimes.com/interactive/2026/12/24/us/trump-white-house-ballroom-east-wing-bunker-security.html)
+4. [Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid](https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html)
 
-The precise locations of a historic bomb shelter and other hidden White House structures were revealed during excavation for the president’s East Wing ballroom.
+Using a tactic that had previously yielded little success, rogue Republicans and determined Democrats commandeered the House floor a record number of times this Congress.
 
 
-9. [Fraternity Sued by Cornell’s Jane Doe Had an Adviser. Where Was He?](https://www.nytimes.com/2026/12/26/nyregion/cornell-jane-doe-chi-phi-adviser.html)
+5. [Fraternity Sued by Cornell’s Jane Doe Had an Adviser. Where Was He?](https://www.nytimes.com/2026/12/26/nyregion/cornell-jane-doe-chi-phi-adviser.html)
 
 The adviser, 52-year-old Rob Shuck, spent 13 years as a student, living for much of that time in the basement of the Chi Phi fraternity house.
 
 
-10. [Subpoena Fight Reveals a Sweeping Federal Inquiry Into Ilhan Omar](https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html)
+6. [Socialism Is Bad. Young Americans Need to Be Told Why.](https://www.nytimes.com/2026/12/25/opinion/democratic-socialism-america-youth-politics.html)
 
-A grand jury subpoena issued to a Virginia woman is one of at least 80 connected to a sprawling criminal investigation of Ms. Omar’s immigration history.
+The generational shift in Americans’ attitudes about capitalism is real.
+
+
+7. [Have Americans Been Thinking About Dementia Care All Wrong?](https://www.nytimes.com/2026/12/27/magazine/dementia-care-village-netherlands.html)
+
+The world’s first “dementia village” helps residents embrace the “dignity of risk.”
+
+
+8. [G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push](https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html)
+
+Marginalized during the Trump era, old-school, small-government Republicans are hoping to wrest back influence before the 2028 presidential election.
+
+
+9. [Secret Report Found Air Force Was Unprepared for Iran War](https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html)
+
+The study, commissioned by the Air Force itself, identified failures that plagued the first weeks of the conflict and warned that if not fixed would leave the U.S. vulnerable in any war with China.
+
+
+10. [‘No End in Sight.’ Nancy Guthrie’s Family Grieves Under a Withering Spotlight.](https://www.nytimes.com/2026/12/27/us/nancy-guthrie-kidnapped.html)
+
+In their first interview, Annie Guthrie and her husband talk of their frustration with the lack of answers, and their fear of the online mobs that have turned on them.
 
 
