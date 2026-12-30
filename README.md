@@ -1,52 +1,52 @@
-## 📰 NYTimes Most Popular (Updated: 2026-12-30 11:41:41)
+## 📰 NYTimes Most Popular (Updated: 2026-12-30 19:18:09)
 
-1. [‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea](https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html)
+1. [At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant](https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html)
 
-As Russia pummels Ukraine, Kyiv has fought back by striking transport links to the occupied Crimean Peninsula, destabilizing its residents.
-
-
-2. [Mark Kelly: Time to Stop This Reckless President](https://www.nytimes.com/2026/12/29/opinion/trump-cuba-rubio-congress.html)
-
-Americans deserve more than Trump’s half-baked rationale for the attack on Cuba.
+In unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace them all.
 
 
-3. [10 Nutrition Lessons to Carry Into the New Year](https://www.nytimes.com/2026/12/28/well/eat/healthy-eating-tips-2027.html)
-
-Here’s what we learned about sugar, fermented foods, supplements, food poisoning and more in 2026.
-
-
-4. [The Start of the Affair: Jensen Huang, Alice Huang and China’s Chip Pipeline](https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html)
-
-Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.
-
-
-5. [Portland Names a New Villain in Its Drug Crisis: Recycling](https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html)
-
-Portland, Ore., no stranger to urban ills started by good intentions, is now confronting the blight that seems to follow a 50-year-old program that offers cash for recyclables.
-
-
-6. [The Killer in the Family Might Help Save Her Life](https://www.nytimes.com/2026/12/28/us/frontotemporal-dementia-mutation-linde-jacobs.html)
-
-Linde Jacobs and her uncle shared a devastating genetic mutation. When he was nearing death, she dived into her family’s darkest secret.
-
-
-7. [What the Science Says About Manifesting Your Hopes and Dreams](https://www.nytimes.com/2026/12/29/opinion/manifesting-resolutions-science.html)
-
-Shaping your thoughts to shape your behavior works. Expecting the universe to solve your problems doesn’t.
-
-
-8. [She Survived 903 Days of Torture. Then She and Her Sister Got Back to Work.](https://www.nytimes.com/2026/12/29/opinion/elizabeth-tsurkov-iraq-sisterhood.html)
+2. [She Survived 903 Days of Torture. Then She and Her Sister Got Back to Work.](https://www.nytimes.com/2026/12/29/opinion/elizabeth-tsurkov-iraq-sisterhood.html)
 
 Sisterhood is powerful.
 
 
-9. [Woman Who Was Fatally Shot by Police in Oregon Was Unarmed, Officials Say](https://www.nytimes.com/2026/12/28/us/politics/burns-oregon-police-shooting-timmerman.html)
+3. [Woman Who Was Fatally Shot by Police in Oregon Was Unarmed, Officials Say](https://www.nytimes.com/2026/12/28/us/politics/burns-oregon-police-shooting-timmerman.html)
 
 The shooting of Katherine Timmerman in Burns, Ore., had been shrouded in mystery for much of the month.
 
 
-10. [America’s Tiniest Newspaper Comes in an Egg Carton](https://www.nytimes.com/2026/12/28/style/vital-times-egg-carton-newspaper-vital-farms.html)
+4. [Bill Gates Has Donated at Least $10 Billion to a New Nonprofit](https://www.nytimes.com/2026/12/28/us/politics/bill-gates-donation-new-nonprofit.html)
 
-Vital Times, a small publication with a big audience, covers the barnyard.
+The Microsoft founder has quietly built an organization that gives him capacity to execute his policy objectives around the globe.
+
+
+5. [HBO’s ‘Harry Potter’ Is a Huge Hit. The J.K. Rowling Boycott Is Not.](https://www.nytimes.com/2026/12/29/business/media/hbo-harry-potter-jk-rowling.html)
+
+The series premiere drew 46.8 million viewers in three days, underscoring the boy wizard’s enduring appeal amid a debate over Ms. Rowling’s views on transgender rights.
+
+
+6. [Secrecy. Chaos. Retreat. Inside the Opening of Trump’s War in Iran.](https://www.nytimes.com/interactive/2026/12/28/us/politics/iran-war-trump-us-missteps.html)
+
+Misjudging the Iranians was only part of the problem in a conflict that left service members in the cross hairs.
+
+
+7. [I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.](https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html)
+
+The president has taken custody of a very American impulse to treat Iran and Cuba as permanent enemies, launching wars to settle some of Washington’s oldest scores.
+
+
+8. [Chinese Intelligence Used Lawyer to Target U.S. Diplomats With Sex](https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html)
+
+The woman’s access to the U.S. Embassy in Beijing let her cultivate American contacts and try to collect secrets until the authorities found out. Her law firm, WilmerHale, fired her in 2024.
+
+
+9. [In Striking Cuba, Trump Defies Post-Midterm Politics](https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html)
+
+The president has made clear that he will ignore the sharp shift against him in the political climate and that he has no intention of governing like a lame duck.
+
+
+10. [Corey Lewandowski Got D.H.S. Badges Through an Unusual ‘High Priority’ Request](https://www.nytimes.com/2026/12/29/us/politics/corey-lewandowski-dhs-badge.html)
+
+Mr. Lewandowski, who served as acting chief of staff to the homeland security secretary, later flashed a federal law enforcement credential after leaving government. Former officials said such badges had not been offered to D.H.S. secretaries or their staff in the past.
 
 
