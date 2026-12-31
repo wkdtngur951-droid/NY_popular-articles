@@ -1,38 +1,38 @@
-## 📰 NYTimes Most Popular (Updated: 2026-12-31 16:11:53)
+## 📰 NYTimes Most Popular (Updated: 2026-12-31 22:33:52)
 
-1. [The Best Longevity Advice We Got This Year](https://www.nytimes.com/2026/12/29/well/best-longevity-advice-2026.html)
+1. [Evacuations Ordered in Los Angeles as Rain Bears Down](https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html)
 
-These nine tips are backed by research and surprisingly simple.
-
-
-2. [Rose Parade Is Postponed for the First Time as Storms Pound California](https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html)
-
-Organizers said the parade in Pasadena, a New Year’s Day tradition for more than a century, is likely to be held one day later.
+Some cities are calling off New Year’s Eve celebrations amid dire warnings for rain and snow in California.
 
 
-3. [America Is Souring on Its Casino Mogul President. And on Gambling.](https://www.nytimes.com/2026/12/30/opinion/gambling-backlash-democrats-trump.html)
+2. [How Elon Musk Copied Anthropic’s A.I. and Got Caught](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html)
 
-This should be a Republican issue.
-
-
-4. [Bryan Kohberger’s Family Discussed Idaho Murders Before His Arrest](https://www.nytimes.com/2026/12/30/us/kohberger-family-idaho-murders.html)
-
-An audio recording of an F.B.I. interview reveals that Mr. Kohberger analyzed the 2022 killings with his family, and his sisters debated whether he was involved.
+Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off.
 
 
-5. [The End of the Affair: A Spy Warning, Trump’s Silence and the Undoing of Jensen Huang](https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html)
-
-Investigators closed in on the Megaspeed executive Alice Huang, with whom Nvidia’s chief was having an affair, setting a spectacular fallout into motion.
-
-
-6. [We Can No Longer Ignore the Danger of A.I. This Is What We Need to Do in 2027.](https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html)
-
-What the country learns in California can lay the groundwork for the bipartisan congressional action that America and the world need.
-
-
-7. [Portland Names a New Villain in Its Drug Crisis: Recycling](https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html)
+3. [Portland Names a New Villain in Its Drug Crisis: Recycling](https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html)
 
 Portland, Ore., no stranger to urban ills started by good intentions, is now confronting the blight that seems to follow a 50-year-old program that offers cash for recyclables.
+
+
+4. [Why You Should Still Drink Wine, Despite Everything](https://www.nytimes.com/2026/12/31/opinion/wine-drinking-alcohol-health.html)
+
+Drinking wine still enhances our lives, and involves only a relatively small health trade-off.
+
+
+5. [I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.](https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html)
+
+The president has followed a very American impulse to treat Iran and Cuba as permanent enemies, starting wars to settle old Washington scores.
+
+
+6. [How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War](https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html)
+
+An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.
+
+
+7. [12 Predictions for Life in 2027](https://www.nytimes.com/2026/12/30/style/2027-trend-predictions.html)
+
+What we’ll eat, wear and worry about next year.
 
 
 8. [She Survived 903 Days of Torture. Then She and Her Sister Got Back to Work.](https://www.nytimes.com/2026/12/29/opinion/elizabeth-tsurkov-iraq-sisterhood.html)
@@ -40,13 +40,13 @@ Portland, Ore., no stranger to urban ills started by good intentions, is now con
 Sisterhood is powerful.
 
 
-9. [Lawyer Is Said to Have Used Sex to Target U.S. Diplomats for China](https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html)
+9. [The D.S.A. Extols the Cuban Government, and Some Democrats Wince](https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html)
 
-The woman’s access to the U.S. Embassy in Beijing let her cultivate American contacts and try to collect secrets until the authorities found out. Her law firm, WilmerHale, fired her in 2024.
+The Democratic Socialists of America said Cuba’s government was an “example” for the world. A Democratic congressman said the group was “absurdly naïve.”
 
 
-10. [I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.](https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html)
+10. [Bryan Kohberger’s Family Discussed Idaho Murders Before His Arrest](https://www.nytimes.com/2026/12/30/us/kohberger-family-idaho-murders.html)
 
-The president has followed a very American impulse to treat Iran and Cuba as permanent enemies, starting wars to settle old Washington scores.
+An audio recording of an F.B.I. interview reveals that Mr. Kohberger analyzed the 2022 killings with his family, and his sisters debated whether he was involved.
 
 
