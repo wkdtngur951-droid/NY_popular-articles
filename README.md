@@ -1,8 +1,8 @@
-## 📰 NYTimes Most Popular (Updated: 2027-01-01 03:39:41)
+## 📰 NYTimes Most Popular (Updated: 2027-01-01 12:27:07)
 
-1. [How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War](https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html)
+1. [Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be.](https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html)
 
-An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.
+A year ago, the technology seemed capable only of parroting or remixing concepts from the data it trained on. But recently it may have crossed a threshold.
 
 
 2. [I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.](https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html)
@@ -10,34 +10,34 @@ An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei 
 The president has followed a very American impulse to treat Iran and Cuba as permanent enemies, starting wars to settle old Washington scores.
 
 
-3. [N.Y. Hospital Made Lucrative Deals to Give U.S. Organs to Overseas Patients](https://www.nytimes.com/2026/12/31/us/organ-transplants-tourism-foreign.html)
+3. [Joyce Carol Oates Apologizes for Posts Aimed at Seth Rogen](https://www.nytimes.com/2026/12/30/style/seth-rogen-joyce-carol-oates-the-invite.html)
 
-Montefiore Medical Center agreed to provide transplants to people from Abu Dhabi and negotiated other deals with Middle Eastern nations, a congressional report found.
-
-
-4. [Trump’s D.C. Golf Course Wins Approval by Board That His Allies Control](https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html)
-
-The board met on New Year’s Eve in a rush to advance four of President Trump’s pet projects before Democrats take control of Congress on Sunday.
+The prolific author has been active on social media in the last few years. This week, she said Rogen was “thoroughly unattractive” in “The Invite,” prompting a backlash, including by his own mother.
 
 
-5. [Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead](https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html)
+4. [How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War](https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html)
 
-At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community.
-
-
-6. [Inside Ukraine’s Largest Counteroffensive of the Year](https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html)
-
-Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.
+An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.
 
 
-7. [In a Washington Suburb, an End to a War Over Décor](https://www.nytimes.com/2026/12/31/us/politics/washington-suburb-hoa-dispute.html)
+5. [Bryan Kohberger’s Family Discussed Idaho Murders Before His Arrest](https://www.nytimes.com/2026/12/30/us/kohberger-family-idaho-murders.html)
 
-Frank Capone fought his HOA over bird feeders, holiday lights and parking rules. Six years later he’s out $40,000, but the birds are happy.
+An audio recording of an F.B.I. interview reveals that Mr. Kohberger analyzed the 2022 killings with his family, and his sisters debated whether he was involved.
 
 
-8. [Why You Should Still Drink Wine, Despite Everything](https://www.nytimes.com/2026/12/31/opinion/wine-drinking-alcohol-health.html)
+6. [Planning Board Approves Trump Golf Course and Advances Other Prized Projects](https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html)
 
-Drinking wine still enhances our lives, and involves only a relatively small health trade-off.
+A commission controlled by the president’s allies met on New Year’s Eve in a rush to advance several D.C. projects before Democrats take control of Congress on Sunday.
+
+
+7. [Luxury C.E.O. Apologizes for Saying Clients Were Milked ‘Like Cows’](https://www.nytimes.com/2026/12/30/style/luca-de-meo-kering-gucci-customers.html)
+
+Luca de Meo, the head of Kering, the parent company of Gucci, said his comments “went too far,” and a spokeswoman said they had been taken out of context.
+
+
+8. [Intense Storm Drenches California, Causing Disruptions on New Year’s Eve](https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html)
+
+The storm has brought heavy rains, mudslides and even a tornado in Southern California, which is expected to bear the brunt of the impact, forecasters said.
 
 
 9. [12 Predictions for Life in 2027](https://www.nytimes.com/2026/12/30/style/2027-trend-predictions.html)
@@ -45,8 +45,8 @@ Drinking wine still enhances our lives, and involves only a relatively small hea
 What we’ll eat, wear and worry about next year.
 
 
-10. [Intense Storm Drenches California, Causing Disruptions on New Year’s Eve](https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html)
+10. [N.Y. Hospital Made Lucrative Deals to Give U.S. Organs to Overseas Patients](https://www.nytimes.com/2026/12/31/us/organ-transplants-tourism-foreign.html)
 
-The storm has brought heavy rains, mudslides and even a tornado in Southern California, which is expected to bear the brunt of the impact, forecasters said.
+Montefiore Medical Center agreed to provide transplants to people from Abu Dhabi and negotiated other deals with Middle Eastern nations, a congressional report found.
 
 
