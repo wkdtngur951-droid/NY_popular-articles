@@ -1,52 +1,52 @@
-## 📰 NYTimes Most Popular (Updated: 2027-01-01 20:45:06)
+## 📰 NYTimes Most Popular (Updated: 2027-01-02 01:53:28)
 
-1. [Bryan Kohberger’s Family Discussed Idaho Murders Before His Arrest](https://www.nytimes.com/2026/12/30/us/kohberger-family-idaho-murders.html)
+1. [The Role of Trump’s Trustees in the Kennedy Center Chaos](https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html)
 
-An audio recording of an F.B.I. interview reveals that Mr. Kohberger analyzed the 2022 killings with his family, and his sisters debated whether he was involved.
-
-
-2. [Nearly 400 Readers Told Us Their Silliest New Year’s Resolutions. These Are Our Favorites.](https://www.nytimes.com/2026/12/31/opinion/new-years-resolutions.html)
-
-We asked for your silliest, most achievable New Year’s resolutions. 400 people wrote in.
+By law, the Kennedy Center’s board of trustees maintains and protects the institution. Instead the performing arts center and its board are in shambles.
 
 
-3. [Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be.](https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html)
+2. [Kevin McCarthy: My Advice to Hakeem Jeffries](https://www.nytimes.com/2027/01/01/opinion/kevin-mccarthy-advice-hakeem-jeffries.html)
 
-A year ago, the technology seemed capable only of parroting or remixing concepts from the data it trained on. But recently it may have crossed a threshold.
-
-
-4. [Inside Ukraine’s Largest Counteroffensive of the Year](https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html)
-
-Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.
+Lasting change is possible with clarity of purpose and cheerful persistence, even during a period of divided government.
 
 
-5. [How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War](https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html)
+3. [See Pictures of the Storms Slamming California](https://www.nytimes.com/2026/12/30/weather/california-storm-flooding-photos.html)
+
+People up and down the state are facing days of heavy rain and snow.
+
+
+4. [Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court](https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html)
+
+In his annual year-end report, Chief Justice Roberts drew on history to insist that the judiciary deserves respect from the other branches.
+
+
+5. [California Tornado Sends a Man Tumbling in His Trailer](https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html)
+
+The tornado, part of the powerful storm system that is drenching Southern California, lifted the trailer and left it in a broken heap 60 feet away.
+
+
+6. [They’re Sleek, Cheap and Fuel-Efficient. Why Did Trump Just Ban Them?](https://www.nytimes.com/2027/01/01/opinion/china-evs-cars-us-trump-auto.html)
+
+Banning Chinese E.V.s will put Detroit further behind the curve.
+
+
+7. [J.K. Rowling, Her Books and Her Beliefs](https://www.nytimes.com/2027/01/01/opinion/rowling-trans-rights.html)
+
+Readers respond to a guest essay about how the reputation of the author of the Harry Potter series has been affected by her views on trans people. Also: Guatemala’s past and present.
+
+
+8. [How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War](https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html)
 
 An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.
 
 
-6. [Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War](https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html)
+9. [10 Nutrition Lessons to Carry Into the New Year](https://www.nytimes.com/2026/12/28/well/eat/healthy-eating-tips-2027.html)
 
-The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.
-
-
-7. [Why You Should Still Drink Wine, Despite Everything](https://www.nytimes.com/2026/12/31/opinion/wine-drinking-alcohol-health.html)
-
-Drinking wine still enhances our lives, and involves only a relatively small health trade-off.
+Here’s what we learned about sugar, fermented foods, supplements, food poisoning and more in 2026.
 
 
-8. [The Top Movies of 2026, According to Times Readers](https://www.nytimes.com/2026/12/31/movies/2026-best-movies-readers-you-can-see-everything-michael.html)
+10. [A New Dilemma for Republicans in Congress: Cooperate or Capitulate](https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html)
 
-What was the best film of the year? We asked you to vote, and while there were overlaps with our critics and experts, you surprised us, too.
-
-
-9. [N.Y. Hospital Made Lucrative Deals to Give U.S. Organs to Overseas Patients](https://www.nytimes.com/2026/12/31/us/organ-transplants-tourism-foreign.html)
-
-Montefiore Medical Center agreed to provide transplants to people from Abu Dhabi and negotiated other deals with Middle Eastern nations, a congressional report found.
-
-
-10. [He Moved to Ohio to Die. Then an Odd Thing Happened.](https://www.nytimes.com/2026/12/30/nyregion/prostate-cancer-diagnosis-brian-cahill.html)
-
-Brian Cahill had accepted that prostate cancer was going to end his life. Now he’s not so sure about that — or how to handle having a future.
+G.O.P. lawmakers are in a difficult spot, caught between energized Democrats and a president who proposes cutting deals while threatening vetoes.
 
 
